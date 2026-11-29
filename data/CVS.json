@@ -1,7 +1,7 @@
 {
   "symbol": "CVS",
   "name": "CVS Health",
-  "updated": "2026-11-28T03:48:58.910656+00:00",
+  "updated": "2026-11-29T02:56:09.239243+00:00",
   "news": [
     {
       "title": "Cvs Health Declares Quarterly Dividend - TradingView",
@@ -1389,20 +1389,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1795789800,
         "start": 1795770000,
+        "end": 1795789800,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1795802400,
         "start": 1795789800,
+        "end": 1795802400,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1795827600,
         "start": 1795802400,
+        "end": 1795827600,
         "gmtoffset": -18000
       }
     },

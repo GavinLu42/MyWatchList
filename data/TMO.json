@@ -1,7 +1,7 @@
 {
   "symbol": "TMO",
   "name": "Thermo Fisher Scientific",
-  "updated": "2026-11-28T03:49:04.535968+00:00",
+  "updated": "2026-11-29T02:56:15.085071+00:00",
   "news": [
     {
       "title": "Thermo Fisher Scientific stock raises guidance and trades at EUR 596.90 - AD HOC NEWS",
@@ -1389,20 +1389,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1795789800,
         "start": 1795770000,
+        "end": 1795789800,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1795802400,
         "start": 1795789800,
+        "end": 1795802400,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1795827600,
         "start": 1795802400,
+        "end": 1795827600,
         "gmtoffset": -18000
       }
     },
