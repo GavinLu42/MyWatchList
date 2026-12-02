@@ -1,7 +1,7 @@
 {
   "symbol": "FXAIX",
   "name": "Fidelity 500 Index Fund",
-  "updated": "2026-12-01T10:36:42.466315+00:00",
+  "updated": "2026-12-02T17:20:37.683684+00:00",
   "news": [
     {
       "title": "Stock Market News From Sept. 30, 2026: Dow, S&P 500 Fall; Nasdaq Rises After PCE Inflation Data; Boeing, GameStop, Robinhood, Micron and More Movers - barrons.com",
@@ -249,6 +249,13 @@
       "category": "company"
     },
     {
+      "title": "FXAIX Price History for Fidelity 500 Index Fund Mutual Fund - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82V0hteVF5WDE2VkE3VGw1NUN3U09nTi16cDdWa1E0RVpCWnJJanAwOXVmdzhhclNkZUl4Umd5dXlvLWhZNmlIclI1THdTdjF0RUhNMjZuSkRpXzZxQnRQRDBvLVVISVNuaXoxMV9UdXVkNTJJTm9fclUxMVYydw?oc=5",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
       "title": "The Best Index Funds for 2026 - Morningstar",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CT3VYLUNKQzhYb05rbGtqNTBESnNhSFFuWV8tdTZaQXpXMzZPbjUxSXI1VUVVejFsbmV4RDA2ZkhyT2VnVGQwMnNBNTQ2ZDJuakdiSUpGRmVoOFhlcWMw?oc=5",
       "pubDate": "Wed, 24 May 2023 08:23:53 GMT",
@@ -345,20 +352,9 @@
       "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
       "source": "",
       "category": "company"
-    },
-    {
-      "title": "Vanguard S&P 500 ETF (VOO): Graham Stephan Likes This Index Fund - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaVlMTHFNR2VEbmdZN1U4eWpKbVR6MHZrZzZfYnY1TUoxbFZkbmJKbGVaZVNHVWhTZ24tWmNfRmFVNV9sSk55OWpiSGFtTHVfZXhyaDVsa0VCSml4SjB1cG5KbkttSDJNTkxYLXAzb2owWmlSVTZYNU5CUFNQMTFuRmFLdm4ybDgwVWhnV0R0bms?oc=5",
-      "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
-      "source": "",
-      "category": "company"
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-01",
-      "close": 237.06
-    },
     {
       "date": "2025-12-02",
       "close": 237.65
@@ -1358,6 +1354,10 @@
     {
       "date": "2026-11-30",
       "close": 255.59
+    },
+    {
+      "date": "2026-12-01",
+      "close": 257.68
     }
   ],
   "meta": {
@@ -1367,39 +1367,39 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 1304515800,
-    "regularMarketTime": 1796086958,
+    "regularMarketTime": 1796216786,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 255.59,
-    "regularMarketChangePercent": 0.654,
-    "fulldayPrice": 255.59,
-    "fulldayChange": 1.66,
-    "fulldayChangePercent": 0.654,
+    "regularMarketPrice": 257.68,
+    "regularMarketChangePercent": 0.818,
+    "fulldayPrice": 257.68,
+    "fulldayChange": 2.09,
+    "fulldayChangePercent": 0.818,
     "fiftyTwoWeekHigh": 271.69,
     "fiftyTwoWeekLow": 220.95,
     "longName": "Fidelity 500 Index",
     "shortName": "Fidelity 500 Index Fund",
-    "chartPreviousClose": 238.3,
+    "chartPreviousClose": 237.65,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1796115600,
-        "end": 1796135400,
+        "end": 1796221800,
+        "start": 1796202000,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1796135400,
-        "end": 1796158800,
+        "end": 1796245200,
+        "start": 1796221800,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1796158800,
-        "end": 1796173200,
+        "end": 1796259600,
+        "start": 1796245200,
         "gmtoffset": -18000
       }
     },
