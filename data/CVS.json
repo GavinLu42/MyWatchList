@@ -1,7 +1,7 @@
 {
   "symbol": "CVS",
   "name": "CVS Health",
-  "updated": "2026-12-02T17:20:43.922472+00:00",
+  "updated": "2026-12-03T21:26:37.281876+00:00",
   "news": [
     {
       "title": "Cvs Health Declares Quarterly Dividend - TradingView",
@@ -355,14 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-02",
-      "close": 77.62
-    },
-    {
-      "date": "2025-12-03",
-      "close": 75.0
-    },
     {
       "date": "2025-12-04",
       "close": 76.75
@@ -1361,7 +1353,11 @@
     },
     {
       "date": "2026-12-02",
-      "close": 82.94
+      "close": 84.2
+    },
+    {
+      "date": "2026-12-03",
+      "close": 85.31
     }
   ],
   "meta": {
@@ -1371,42 +1367,42 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 99153000,
-    "regularMarketTime": 1796232022,
+    "regularMarketTime": 1796331602,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 82.94,
-    "regularMarketChangePercent": 2.395,
-    "fulldayPrice": 82.94,
-    "fulldayChange": 1.94,
-    "fulldayChangePercent": 2.395,
+    "regularMarketPrice": 85.31,
+    "regularMarketChangePercent": 1.318,
+    "fulldayPrice": 84.924,
+    "fulldayChange": 0.724,
+    "fulldayChangePercent": 0.86,
     "fiftyTwoWeekHigh": 110.68,
     "fiftyTwoWeekLow": 69.51,
-    "regularMarketDayHigh": 83.18,
-    "regularMarketDayLow": 81.721,
-    "regularMarketVolume": 3014578,
+    "regularMarketDayHigh": 85.41,
+    "regularMarketDayLow": 83.85,
+    "regularMarketVolume": 10023986,
     "longName": "CVS Health Corporation",
     "shortName": "CVS Health Corporation",
-    "chartPreviousClose": 77.62,
+    "chartPreviousClose": 75.0,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1796202000,
-        "end": 1796221800,
+        "end": 1796308200,
+        "start": 1796288400,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1796221800,
-        "end": 1796245200,
+        "end": 1796331600,
+        "start": 1796308200,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1796245200,
-        "end": 1796259600,
+        "end": 1796346000,
+        "start": 1796331600,
         "gmtoffset": -18000
       }
     },
