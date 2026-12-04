@@ -1,7 +1,7 @@
 {
   "symbol": "ARE",
   "name": "Alexandria Real Estate Equities",
-  "updated": "2026-12-03T21:26:41.518256+00:00",
+  "updated": "2026-12-04T10:58:59.706541+00:00",
   "news": [
     {
       "title": "O'Melveny Guides $5B Alexandria Real Estate Credit Line - Law360",
@@ -1374,14 +1374,14 @@
     "exchangeTimezoneName": "America/New_York",
     "regularMarketPrice": 39.37,
     "regularMarketChangePercent": -1.943,
-    "fulldayPrice": 39.37,
-    "fulldayChange": -0.78,
-    "fulldayChangePercent": -1.943,
+    "fulldayPrice": 39.06,
+    "fulldayChange": -0.31,
+    "fulldayChangePercent": -0.787,
     "fiftyTwoWeekHigh": 59.76,
     "fiftyTwoWeekLow": 38.34,
     "regularMarketDayHigh": 40.0,
     "regularMarketDayLow": 38.63,
-    "regularMarketVolume": 3759472,
+    "regularMarketVolume": 3768420,
     "longName": "Alexandria Real Estate Equities, Inc.",
     "shortName": "Alexandria Real Estate Equities",
     "chartPreviousClose": 48.42,
@@ -1389,20 +1389,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1796288400,
-        "end": 1796308200,
+        "end": 1796394600,
+        "start": 1796374800,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1796308200,
-        "end": 1796331600,
+        "end": 1796418000,
+        "start": 1796394600,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1796331600,
-        "end": 1796346000,
+        "end": 1796432400,
+        "start": 1796418000,
         "gmtoffset": -18000
       }
     },

@@ -1,7 +1,7 @@
 {
   "symbol": "FSAGX",
   "name": "Fidelity Select Gold Portfolio",
-  "updated": "2026-12-03T21:26:33.238571+00:00",
+  "updated": "2026-12-04T10:58:51.841844+00:00",
   "news": [
     {
       "title": "S&P 500 dips, Nasdaq higher after data shows moderate inflation rise - Reuters",
@@ -1354,6 +1354,10 @@
     {
       "date": "2026-12-02",
       "close": 55.88
+    },
+    {
+      "date": "2026-12-03",
+      "close": 57.15
     }
   ],
   "meta": {
@@ -1363,16 +1367,16 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 503591400,
-    "regularMarketTime": 1796303183,
+    "regularMarketTime": 1796346173,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 55.88,
-    "regularMarketChangePercent": 1.915,
-    "fulldayPrice": 55.88,
-    "fulldayChange": 1.05,
-    "fulldayChangePercent": 1.915,
+    "regularMarketPrice": 57.15,
+    "regularMarketChangePercent": 2.273,
+    "fulldayPrice": 57.15,
+    "fulldayChange": 1.27,
+    "fulldayChangePercent": 2.273,
     "fiftyTwoWeekHigh": 79.83,
     "fiftyTwoWeekLow": 47.4,
     "longName": "Fidelity Select Gold",
@@ -1382,20 +1386,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1796288400,
-        "end": 1796308200,
+        "start": 1796374800,
+        "end": 1796394600,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1796308200,
-        "end": 1796331600,
+        "start": 1796394600,
+        "end": 1796418000,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1796331600,
-        "end": 1796346000,
+        "start": 1796418000,
+        "end": 1796432400,
         "gmtoffset": -18000
       }
     },
