@@ -1,7 +1,7 @@
 {
   "symbol": "SMH",
   "name": "VanEck Semiconductor ETF",
-  "updated": "2026-12-04T10:58:53.603041+00:00",
+  "updated": "2026-12-05T03:30:20.400497+00:00",
   "news": [
     {
       "title": "Micron's AI Earnings Surge Boosts Korean Semiconductor Hopes - chosun.com",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-04",
-      "close": 361.6
-    },
     {
       "date": "2025-12-05",
       "close": 364.42
@@ -1358,6 +1354,10 @@
     {
       "date": "2026-12-03",
       "close": 469.17
+    },
+    {
+      "date": "2026-12-04",
+      "close": 440.79
     }
   ],
   "meta": {
@@ -1367,24 +1367,24 @@
     "fullExchangeName": "NasdaqGM",
     "instrumentType": "ETF",
     "firstTradeDate": 960211800,
-    "regularMarketTime": 1796331600,
+    "regularMarketTime": 1796418000,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 469.17,
-    "regularMarketChangePercent": 3.019,
-    "fulldayPrice": 448.24,
-    "fulldayChange": -20.93,
-    "fulldayChangePercent": -4.461,
+    "regularMarketPrice": 440.79,
+    "regularMarketChangePercent": -6.049,
+    "fulldayPrice": 440.79,
+    "fulldayChange": -37.02,
+    "fulldayChangePercent": -7.891,
     "fiftyTwoWeekHigh": 671.83,
     "fiftyTwoWeekLow": 338.06,
-    "regularMarketDayHigh": 473.928,
-    "regularMarketDayLow": 454.75,
-    "regularMarketVolume": 8070889,
+    "regularMarketDayHigh": 448.0,
+    "regularMarketDayLow": 437.068,
+    "regularMarketVolume": 10583524,
     "longName": "VanEck Semiconductor ETF",
     "shortName": "VanEck Semiconductor ETF",
-    "chartPreviousClose": 364.37,
+    "chartPreviousClose": 361.6,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {

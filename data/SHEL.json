@@ -1,7 +1,7 @@
 {
   "symbol": "SHEL",
   "name": "Shell plc",
-  "updated": "2026-12-04T10:58:57.761838+00:00",
+  "updated": "2026-12-05T03:30:24.595289+00:00",
   "news": [
     {
       "title": "Canadian Oil and Gas Industry on Track for Biggest Dealmaking Boom in a Decade, Analysts Say - energynow.ca",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-04",
-      "close": 74.5
-    },
     {
       "date": "2025-12-05",
       "close": 73.01
@@ -1358,6 +1354,10 @@
     {
       "date": "2026-12-03",
       "close": 97.73
+    },
+    {
+      "date": "2026-12-04",
+      "close": 97.87
     }
   ],
   "meta": {
@@ -1367,24 +1367,24 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 447949800,
-    "regularMarketTime": 1796331602,
+    "regularMarketTime": 1796418002,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 97.73,
-    "regularMarketChangePercent": -1.303,
-    "fulldayPrice": 97.84,
-    "fulldayChange": 0.12,
-    "fulldayChangePercent": 0.123,
+    "regularMarketPrice": 97.87,
+    "regularMarketChangePercent": 0.143,
+    "fulldayPrice": 97.87,
+    "fulldayChange": 0.14,
+    "fulldayChangePercent": 0.143,
     "fiftyTwoWeekHigh": 109.37,
     "fiftyTwoWeekLow": 68.625,
-    "regularMarketDayHigh": 98.72,
-    "regularMarketDayLow": 97.581,
-    "regularMarketVolume": 3484286,
+    "regularMarketDayHigh": 98.33,
+    "regularMarketDayLow": 97.54,
+    "regularMarketVolume": 3855805,
     "longName": "Shell plc",
     "shortName": "Shell PLC",
-    "chartPreviousClose": 75.12,
+    "chartPreviousClose": 74.5,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
