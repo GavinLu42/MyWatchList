@@ -1,7 +1,7 @@
 {
   "symbol": "ARE",
   "name": "Alexandria Real Estate Equities",
-  "updated": "2026-12-06T03:07:55.661592+00:00",
+  "updated": "2026-12-07T03:15:09.376370+00:00",
   "news": [
     {
       "title": "O'Melveny Guides $5B Alexandria Real Estate Credit Line - Law360",
@@ -291,6 +291,13 @@
       "category": "sector"
     },
     {
+      "title": "The Lab Markets Next Door: Vacant Buildings Slowly Leasing Up In Watertown, Somerville - Bisnow",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONzZ1THZlYTNRNFhjMkZCZVl5Q1NlVDViSDdxcTZoUnlJSS14bVU3MDVDdzd6UUVSVEQyU21sV3ZaOEt5eTI0RUVncllGMGg1ZUFyMEpmRndQTTY5Z0lRTjFZSjNBNEtKZ1o1UGJlYWZ4Wno5S0owRU1yNXR6aVpiZDNsZXhDYkUwSWFQbTZGWmJXNVpLYXpEdGZ0Nm9tMGRJR1BscDRSbDBYblRLaDQwNFZGUnZUUUxIZ2NLOXlFTE1IQldrSkhCWG4xSQ?oc=5",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "",
+      "category": "sector"
+    },
+    {
       "title": "R.I.\u2019s first life science incubator to open in early 2026, with five inaugural companies - bostonglobe.com",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMUpXbmV4YlNFQmRzTmJwZEdOT3hfZzJaQXk1b294TmJjTnNVWmR0Rlp5OGNSNUw3TnRKb2VINDNBeUhYcm90d3o0dzRNTlg0OExYNEoyWkl3czNaSldVSEltV2dBWDRHWGcyZll0MUctbmVxbWd6WmNlZU5ka0RaX2xRUDNZZw?oc=5",
       "pubDate": "Wed, 24 Sep 2025 07:00:00 GMT",
@@ -343,13 +350,6 @@
       "title": "Watertown Mall Sells for $100 Million as Lab Market Slumps, Redevelopment Plans Scrapped - Boston Real Estate Times",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX0tBcFY4RXRUUXdiNjhRY2JyYXhZV1lhTnJpOEtxME5TM21Ed1c5c0pnM3FtXzhEd0hLNUVXODBtSG53TVdIUTItSnNfdGNHMWhJVnJ4alV6Q09XV0x2WlBQSkNCZGJydHdRQlB6OTdVUmJyWG8tRE4xTXhMMHgwMmpHbXA0QnU3cm9nMTJDR2hDcEtsODNINGswZ1JhRUIzZG1jNkdPUm9fYm5MSXVRbVJLSm9lZnF1alBFajJR?oc=5",
       "pubDate": "Wed, 22 Oct 2025 07:00:00 GMT",
-      "source": "",
-      "category": "sector"
-    },
-    {
-      "title": "Life sciences lab real estate is clawing back from disaster. Here\u2019s what that means for investors - cnbc.com",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LNjA5RmtqYnRiYVZwSDNkbWg1QndZeDE2YTRGQW5haWY4bl9rZWFKRlNGSEMzRmFvOFdzTU8zZHNmeDBGeDNjSjFqeGJOOWNZanQ0bnp2M1JmSG1TVklxOGVnUFR3ZHFCOUlDV3dwQkw1OFVJV0dyc1lzNEZoTm8?oc=5",
-      "pubDate": "Wed, 22 Apr 2026 07:00:00 GMT",
       "source": "",
       "category": "sector"
     }
@@ -1374,7 +1374,7 @@
     "exchangeTimezoneName": "America/New_York",
     "regularMarketPrice": 39.62,
     "regularMarketChangePercent": 0.635,
-    "fulldayPrice": 39.62,
+    "fulldayPrice": 39.37,
     "fulldayChange": -0.465,
     "fulldayChangePercent": -1.181,
     "fiftyTwoWeekHigh": 59.76,
@@ -1389,20 +1389,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1796374800,
         "end": 1796394600,
+        "start": 1796374800,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1796394600,
         "end": 1796418000,
+        "start": 1796394600,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1796418000,
         "end": 1796432400,
+        "start": 1796418000,
         "gmtoffset": -18000
       }
     },
