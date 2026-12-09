@@ -1,7 +1,7 @@
 {
   "symbol": "SHEL",
   "name": "Shell plc",
-  "updated": "2026-12-08T07:31:25.290695+00:00",
+  "updated": "2026-12-09T06:34:05.266689+00:00",
   "news": [
     {
       "title": "Canadian Oil and Gas Industry on Track for Biggest Dealmaking Boom in a Decade, Analysts Say - energynow.ca",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-08",
-      "close": 72.7
-    },
     {
       "date": "2025-12-09",
       "close": 72.55
@@ -1358,6 +1354,10 @@
     {
       "date": "2026-12-07",
       "close": 98.96
+    },
+    {
+      "date": "2026-12-08",
+      "close": 99.52
     }
   ],
   "meta": {
@@ -1367,42 +1367,42 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 447949800,
-    "regularMarketTime": 1796677203,
+    "regularMarketTime": 1796763602,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 98.96,
-    "regularMarketChangePercent": 1.114,
-    "fulldayPrice": 98.03,
-    "fulldayChange": 0.16,
-    "fulldayChangePercent": 0.163,
+    "regularMarketPrice": 99.52,
+    "regularMarketChangePercent": 0.566,
+    "fulldayPrice": 99.87,
+    "fulldayChange": 0.91,
+    "fulldayChangePercent": 0.92,
     "fiftyTwoWeekHigh": 109.37,
     "fiftyTwoWeekLow": 68.625,
-    "regularMarketDayHigh": 99.86,
-    "regularMarketDayLow": 98.82,
-    "regularMarketVolume": 4381026,
+    "regularMarketDayHigh": 99.78,
+    "regularMarketDayLow": 98.78,
+    "regularMarketVolume": 3830292,
     "longName": "Shell plc",
     "shortName": "Shell PLC",
-    "chartPreviousClose": 73.01,
+    "chartPreviousClose": 72.7,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1796720400,
-        "end": 1796740200,
+        "start": 1796806800,
+        "end": 1796826600,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1796740200,
-        "end": 1796763600,
+        "start": 1796826600,
+        "end": 1796850000,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1796763600,
-        "end": 1796778000,
+        "start": 1796850000,
+        "end": 1796864400,
         "gmtoffset": -18000
       }
     },
