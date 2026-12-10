@@ -1,7 +1,7 @@
 {
   "symbol": "SMH",
   "name": "VanEck Semiconductor ETF",
-  "updated": "2026-12-09T06:34:00.873220+00:00",
+  "updated": "2026-12-10T10:17:04.322041+00:00",
   "news": [
     {
       "title": "Micron's AI Earnings Surge Boosts Korean Semiconductor Hopes - chosun.com",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-09",
-      "close": 369.0
-    },
     {
       "date": "2025-12-10",
       "close": 374.1
@@ -1358,51 +1354,56 @@
     {
       "date": "2026-12-08",
       "close": 422.91
+    },
+    {
+      "date": "2026-12-09",
+      "close": 435.76
     }
   ],
   "meta": {
     "currency": "USD",
     "symbol": "SMH",
     "exchangeName": "NGM",
+    "isCMEFuture": false,
     "fullExchangeName": "NasdaqGM",
     "instrumentType": "ETF",
     "firstTradeDate": 960211800,
-    "regularMarketTime": 1796763600,
+    "regularMarketTime": 1796850000,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 422.91,
-    "regularMarketChangePercent": -0.097,
-    "fulldayPrice": 416.74,
-    "fulldayChange": -6.58,
-    "fulldayChangePercent": -1.554,
+    "regularMarketPrice": 435.76,
+    "regularMarketChangePercent": 3.038,
+    "fulldayPrice": 428.05,
+    "fulldayChange": -7.71,
+    "fulldayChangePercent": -1.769,
     "fiftyTwoWeekHigh": 671.83,
     "fiftyTwoWeekLow": 338.06,
-    "regularMarketDayHigh": 430.85,
-    "regularMarketDayLow": 418.72,
-    "regularMarketVolume": 6612203,
+    "regularMarketDayHigh": 436.11,
+    "regularMarketDayLow": 419.87,
+    "regularMarketVolume": 7692496,
     "longName": "VanEck Semiconductor ETF",
     "shortName": "VanEck Semiconductor ETF",
-    "chartPreviousClose": 368.55,
+    "chartPreviousClose": 369.0,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1796826600,
-        "start": 1796806800,
+        "end": 1796913000,
+        "start": 1796893200,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1796850000,
-        "start": 1796826600,
+        "end": 1796936400,
+        "start": 1796913000,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1796864400,
-        "start": 1796850000,
+        "end": 1796950800,
+        "start": 1796936400,
         "gmtoffset": -18000
       }
     },

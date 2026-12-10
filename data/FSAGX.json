@@ -1,7 +1,7 @@
 {
   "symbol": "FSAGX",
   "name": "Fidelity Select Gold Portfolio",
-  "updated": "2026-12-09T06:33:58.850484+00:00",
+  "updated": "2026-12-10T10:17:02.052121+00:00",
   "news": [
     {
       "title": "S&P 500 dips, Nasdaq higher after data shows moderate inflation rise - Reuters",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-09",
-      "close": 56.5
-    },
     {
       "date": "2025-12-10",
       "close": 57.37
@@ -1358,48 +1354,53 @@
     {
       "date": "2026-12-08",
       "close": 57.05
+    },
+    {
+      "date": "2026-12-09",
+      "close": 58.43
     }
   ],
   "meta": {
     "currency": "USD",
     "symbol": "FSAGX",
     "exchangeName": "NAS",
+    "isCMEFuture": false,
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 503591400,
-    "regularMarketTime": 1796778138,
+    "regularMarketTime": 1796854657,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 57.05,
-    "regularMarketChangePercent": -1.040763,
-    "fulldayPrice": 57.05,
-    "fulldayChange": -0.6,
-    "fulldayChangePercent": -1.040763,
+    "regularMarketPrice": 58.43,
+    "regularMarketChangePercent": 2.419,
+    "fulldayPrice": 58.43,
+    "fulldayChange": 1.38,
+    "fulldayChangePercent": 2.419,
     "fiftyTwoWeekHigh": 79.83,
     "fiftyTwoWeekLow": 47.4,
     "longName": "Fidelity Select Gold",
     "shortName": "Fidelity Select Gold Pt",
-    "chartPreviousClose": 55.13,
+    "chartPreviousClose": 56.5,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1796806800,
-        "end": 1796826600,
+        "start": 1796893200,
+        "end": 1796913000,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1796826600,
-        "end": 1796850000,
+        "start": 1796913000,
+        "end": 1796936400,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1796850000,
-        "end": 1796864400,
+        "start": 1796936400,
+        "end": 1796950800,
         "gmtoffset": -18000
       }
     },
