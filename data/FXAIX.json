@@ -1,7 +1,7 @@
 {
   "symbol": "FXAIX",
   "name": "Fidelity 500 Index Fund",
-  "updated": "2026-12-11T11:29:15.875589+00:00",
+  "updated": "2026-12-12T11:46:49.933931+00:00",
   "news": [
     {
       "title": "Stock Market News From Sept. 30, 2026: Dow, S&P 500 Fall; Nasdaq Rises After PCE Inflation Data; Boeing, GameStop, Robinhood, Micron and More Movers - barrons.com",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-11",
-      "close": 240.24
-    },
     {
       "date": "2025-12-12",
       "close": 237.69
@@ -1358,6 +1354,10 @@
     {
       "date": "2026-12-10",
       "close": 245.36
+    },
+    {
+      "date": "2026-12-11",
+      "close": 246.06
     }
   ],
   "meta": {
@@ -1368,21 +1368,21 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 1304515800,
-    "regularMarketTime": 1796950956,
+    "regularMarketTime": 1797037355,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 245.36,
-    "regularMarketChangePercent": -2.912,
-    "fulldayPrice": 245.36,
-    "fulldayChange": -7.36,
-    "fulldayChangePercent": -2.912,
+    "regularMarketPrice": 246.06,
+    "regularMarketChangePercent": 0.285,
+    "fulldayPrice": 246.06,
+    "fulldayChange": 0.7,
+    "fulldayChangePercent": 0.285,
     "fiftyTwoWeekHigh": 271.69,
     "fiftyTwoWeekLow": 220.95,
     "longName": "Fidelity 500 Index",
     "shortName": "Fidelity 500 Index Fund",
-    "chartPreviousClose": 239.74,
+    "chartPreviousClose": 240.24,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {

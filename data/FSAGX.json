@@ -1,7 +1,7 @@
 {
   "symbol": "FSAGX",
   "name": "Fidelity Select Gold Portfolio",
-  "updated": "2026-12-11T11:29:17.912784+00:00",
+  "updated": "2026-12-12T11:46:51.939418+00:00",
   "news": [
     {
       "title": "S&P 500 dips, Nasdaq higher after data shows moderate inflation rise - Reuters",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-11",
-      "close": 59.51
-    },
     {
       "date": "2025-12-12",
       "close": 59.08
@@ -1358,6 +1354,10 @@
     {
       "date": "2026-12-10",
       "close": 54.83
+    },
+    {
+      "date": "2026-12-11",
+      "close": 55.03
     }
   ],
   "meta": {
@@ -1368,21 +1368,21 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 503591400,
-    "regularMarketTime": 1796950954,
+    "regularMarketTime": 1797037353,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 54.83,
-    "regularMarketChangePercent": -6.161,
-    "fulldayPrice": 54.83,
-    "fulldayChange": -3.6,
-    "fulldayChangePercent": -6.161,
+    "regularMarketPrice": 55.03,
+    "regularMarketChangePercent": 0.364764,
+    "fulldayPrice": 55.03,
+    "fulldayChange": 0.2,
+    "fulldayChangePercent": 0.364764,
     "fiftyTwoWeekHigh": 79.83,
     "fiftyTwoWeekLow": 47.4,
     "longName": "Fidelity Select Gold",
     "shortName": "Fidelity Select Gold Pt",
-    "chartPreviousClose": 57.37,
+    "chartPreviousClose": 59.51,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
