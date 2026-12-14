@@ -1,7 +1,7 @@
 {
   "symbol": "SHEL",
   "name": "Shell plc",
-  "updated": "2026-12-13T09:32:08.637376+00:00",
+  "updated": "2026-12-14T09:56:09.472811+00:00",
   "news": [
     {
       "title": "Canadian Oil and Gas Industry on Track for Biggest Dealmaking Boom in a Decade, Analysts Say - energynow.ca",
@@ -1375,9 +1375,9 @@
     "exchangeTimezoneName": "America/New_York",
     "regularMarketPrice": 92.55,
     "regularMarketChangePercent": -5.436,
-    "fulldayPrice": 92.55,
-    "fulldayChange": -5.22,
-    "fulldayChangePercent": -5.334,
+    "fulldayPrice": 93.85,
+    "fulldayChange": 1.295,
+    "fulldayChangePercent": 1.399,
     "fiftyTwoWeekHigh": 109.37,
     "fiftyTwoWeekLow": 68.625,
     "regularMarketDayHigh": 94.055,
@@ -1390,20 +1390,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1796979600,
-        "end": 1796999400,
+        "end": 1797258600,
+        "start": 1797238800,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1796999400,
-        "end": 1797022800,
+        "end": 1797282000,
+        "start": 1797258600,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1797022800,
-        "end": 1797037200,
+        "end": 1797296400,
+        "start": 1797282000,
         "gmtoffset": -18000
       }
     },

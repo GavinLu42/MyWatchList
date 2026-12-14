@@ -1,7 +1,7 @@
 {
   "symbol": "ARE",
   "name": "Alexandria Real Estate Equities",
-  "updated": "2026-12-13T09:32:10.925712+00:00",
+  "updated": "2026-12-14T09:56:11.567015+00:00",
   "news": [
     {
       "title": "O'Melveny Guides $5B Alexandria Real Estate Credit Line - Law360",
@@ -312,6 +312,13 @@
       "category": "sector"
     },
     {
+      "title": "BioLife Solutions opens specialized Bothell lab in former church - The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNelVtQTV4ZmszM1lCTDI1SWVxdmxHNlVrbmJxOXZHZFlrOG8xcjBTVDhuRUk4RHI5M3FoTzZfVHhQdS1jVS1TS2pJNHpxSmVic2lOVG5wWm9Hc1pXSFBlM2NmQ2FSWkt3V3lkNFJOTnFKamFHTUFIU0xweHRMa1duOV9PS1lvTEQ2WDFJOUhSX2t5TjhlbXEtNnhnZm5FajEx?oc=5",
+      "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "source": "",
+      "category": "sector"
+    },
+    {
       "title": "New York Life Sciences Vacancy Hits 32.5% as VC Funding Jumps - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm1wakJ0OGdxVTNnZUtacllYbnZfX3JpZ2xZa2dNQ3QxTzdvSUtMSUxYWXN4SjBBWW0zUjUyNmVLdktBUTNOOUFsVXFKanVST0lOWmEzWmM1WERCWnQ4WkloLXd2dW9ZVGVRMGs1b210bmhsemZHbmtJREZ5VzJpVjRsck9uUFpxY05Sd1F2NFE3V0Y3UzMwRg?oc=5",
       "pubDate": "Wed, 23 Sep 2026 15:10:16 GMT",
@@ -342,13 +349,6 @@
     {
       "title": "Alexandria sells Watertown Mall, disrupts life science conversion - The Real Deal",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZXk3NkQ0MndIRlpMR0ZXdW4tTWFGTkl4V2xPLWlQbm9IVHJKdTlmY1ktQ2pLRW1YZ3VDZXF3cmpsT2hhTjdCbjN1TnVOcnNiWmdRdl9HLU84Ql9PMG5DWWdjQm43Qy15eDIybTVNUjRhUXU0d2J5eFZYQ2w4QVg0Q2R1d1hPM1JYbWJHS3dkdXVhZjNvaDRuaVdNWFRucjd0dUl3bm1lZVZLRjMxYlE?oc=5",
-      "pubDate": "Wed, 22 Oct 2025 07:00:00 GMT",
-      "source": "",
-      "category": "sector"
-    },
-    {
-      "title": "Watertown Mall Sells for $100 Million as Lab Market Slumps, Redevelopment Plans Scrapped - Boston Real Estate Times",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX0tBcFY4RXRUUXdiNjhRY2JyYXhZV1lhTnJpOEtxME5TM21Ed1c5c0pnM3FtXzhEd0hLNUVXODBtSG53TVdIUTItSnNfdGNHMWhJVnJ4alV6Q09XV0x2WlBQSkNCZGJydHdRQlB6OTdVUmJyWG8tRE4xTXhMMHgwMmpHbXA0QnU3cm9nMTJDR2hDcEtsODNINGswZ1JhRUIzZG1jNkdPUm9fYm5MSXVRbVJLSm9lZnF1alBFajJR?oc=5",
       "pubDate": "Wed, 22 Oct 2025 07:00:00 GMT",
       "source": "",
       "category": "sector"
@@ -1375,9 +1375,9 @@
     "exchangeTimezoneName": "America/New_York",
     "regularMarketPrice": 37.63,
     "regularMarketChangePercent": 0.481,
-    "fulldayPrice": 37.63,
-    "fulldayChange": 0.15,
-    "fulldayChangePercent": 0.401,
+    "fulldayPrice": 38.73,
+    "fulldayChange": 0.0,
+    "fulldayChangePercent": 0.0,
     "fiftyTwoWeekHigh": 59.76,
     "fiftyTwoWeekLow": 37.4,
     "regularMarketDayHigh": 38.865,
@@ -1390,20 +1390,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1796999400,
-        "start": 1796979600,
+        "start": 1797238800,
+        "end": 1797258600,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1797022800,
-        "start": 1796999400,
+        "start": 1797258600,
+        "end": 1797282000,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1797037200,
-        "start": 1797022800,
+        "start": 1797282000,
+        "end": 1797296400,
         "gmtoffset": -18000
       }
     },

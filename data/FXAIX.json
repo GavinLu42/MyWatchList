@@ -1,7 +1,7 @@
 {
   "symbol": "FXAIX",
   "name": "Fidelity 500 Index Fund",
-  "updated": "2026-12-13T09:31:59.599766+00:00",
+  "updated": "2026-12-14T09:56:01.000188+00:00",
   "news": [
     {
       "title": "Stock Market News From Sept. 30, 2026: Dow, S&P 500 Fall; Nasdaq Rises After PCE Inflation Data; Boeing, GameStop, Robinhood, Micron and More Movers - barrons.com",
@@ -1387,20 +1387,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1796979600,
-        "end": 1796999400,
+        "end": 1797258600,
+        "start": 1797238800,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1796999400,
-        "end": 1797022800,
+        "end": 1797282000,
+        "start": 1797258600,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1797022800,
-        "end": 1797037200,
+        "end": 1797296400,
+        "start": 1797282000,
         "gmtoffset": -18000
       }
     },
