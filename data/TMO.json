@@ -1,7 +1,7 @@
 {
   "symbol": "TMO",
   "name": "Thermo Fisher Scientific",
-  "updated": "2026-12-15T15:58:32.277920+00:00",
+  "updated": "2026-12-16T09:45:04.905568+00:00",
   "news": [
     {
       "title": "Thermo Fisher Scientific stock raises guidance and trades at EUR 596.90 - AD HOC NEWS",
@@ -277,6 +277,13 @@
       "category": "sector"
     },
     {
+      "title": "Is Thermo Fisher Scientific Inc. (TMO) a Top Life Sciences Tools Stock After New Analyst Coverage? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONWJQYkVHZGNuTC1sQTlWQWNjdDJJNVJPcHNFdG1hN2owWWFDOEN2WVVrLVZEWlR0R1lIb2x3el8yUTY5dkhEOU15V01jdTdrN1JWMW01NV9rak1ONmp0WlJlZFZRU2wtVTdQcXNxV29pS0t4MmRqVFNBV29FY2NCOXhGVTc1ODVQV1JySVdFOHhOUGh2dzhlbg?oc=5",
+      "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "source": "",
+      "category": "sector"
+    },
+    {
       "title": "Micro Computed Tomography Market Size to Hit USD 604.94 Million by 2035 - Precedence Research",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41YW5QN0lzT3ZDdG01QVhTVnBFRnlzcUZLaUNQaWhaMGdneE9ESzVUbjF1SVlySHM3dUk5OUZETlV1eGdkX0hYcGlDV3M3OEJfLVdvbkk0UWZCUVhVOWNDX0wyRzAxM1oxMElJNVBONURrVjNJTUE?oc=5",
       "pubDate": "Wed, 24 Dec 2025 08:00:00 GMT",
@@ -345,20 +352,9 @@
       "pubDate": "Wed, 17 Sep 2025 07:00:00 GMT",
       "source": "",
       "category": "sector"
-    },
-    {
-      "title": "RIL Plans Foray Into Genomic Diagnostics - ET HealthWorld",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWp1QmNzSkZjeHlxNzN5NnNKbGVvMkJyQURJUWhzVjlmWlMtdkZibUJfTUNZQ3UyaU5Uel9vWS1GMXQ2WWlVcGtkQjYxZTV5ZHNyMzB2TzF4T05rMnhRM2g0YTBVT0lGTGNqS0VfczZacG92M0ltSjhjaURiNE9GeDJvdTFRV2JkZFZiaDlWNVRjUHczUm1VUEpZcWNVRVpXR3dKMnktc0RPZW45M2dEVdIBtgFBVV95cUxOS251cFFVX0lXWFVnRTFKZzNwWVgyOWVhd2lVYWdQZy00TDFhRXdJRUpZV0R6OWtYNTNiSkJkNGtzTnliWG4zVnpybXVMUmVqZFJlU25lb1hPbmZwZG9IbkQtUU5UdHZOX0dOcE52OUJKQy1GVHVSVWozZGpsS29jYmx1WkVOMjJOVlZiUERlZnBUS0lJWkJrOUh0cFNzTExLZmphcVZ3Zkl6SFhvNlp3OVpBUWVmUQ?oc=5",
-      "pubDate": "Wed, 17 Dec 2025 08:00:00 GMT",
-      "source": "",
-      "category": "sector"
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-15",
-      "close": 575.91
-    },
     {
       "date": "2025-12-16",
       "close": 570.16
@@ -1358,10 +1354,6 @@
     {
       "date": "2026-12-14",
       "close": 672.39
-    },
-    {
-      "date": "2026-12-15",
-      "close": 663.51
     }
   ],
   "meta": {
@@ -1372,21 +1364,21 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 322151400,
-    "regularMarketTime": 1797350305,
+    "regularMarketTime": 1797368402,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 663.505,
-    "regularMarketChangePercent": -1.252,
-    "fulldayPrice": 663.505,
-    "fulldayChange": -8.415,
-    "fulldayChangePercent": -1.252,
+    "regularMarketPrice": 662.67,
+    "regularMarketChangePercent": -1.377,
+    "fulldayPrice": 660.466,
+    "fulldayChange": -2.204,
+    "fulldayChangePercent": -0.333,
     "fiftyTwoWeekHigh": 727.56,
     "fiftyTwoWeekLow": 435.27,
     "regularMarketDayHigh": 676.45,
     "regularMarketDayLow": 659.565,
-    "regularMarketVolume": 351832,
+    "regularMarketVolume": 2030926,
     "longName": "Thermo Fisher Scientific Inc.",
     "shortName": "Thermo Fisher Scientific Inc",
     "chartPreviousClose": 575.91,
@@ -1394,20 +1386,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1797345000,
-        "start": 1797325200,
+        "start": 1797411600,
+        "end": 1797431400,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1797368400,
-        "start": 1797345000,
+        "start": 1797431400,
+        "end": 1797454800,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1797382800,
-        "start": 1797368400,
+        "start": 1797454800,
+        "end": 1797469200,
         "gmtoffset": -18000
       }
     },

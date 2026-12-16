@@ -1,7 +1,7 @@
 {
   "symbol": "FXAIX",
   "name": "Fidelity 500 Index Fund",
-  "updated": "2026-12-15T15:58:19.436962+00:00",
+  "updated": "2026-12-16T09:44:52.615187+00:00",
   "news": [
     {
       "title": "Stock Market News From Sept. 30, 2026: Dow, S&P 500 Fall; Nasdaq Rises After PCE Inflation Data; Boeing, GameStop, Robinhood, Micron and More Movers - barrons.com",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-15",
-      "close": 237.35
-    },
     {
       "date": "2025-12-16",
       "close": 236.79
@@ -1368,16 +1364,16 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 1304515800,
-    "regularMarketTime": 1797296556,
+    "regularMarketTime": 1797382952,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 243.23,
-    "regularMarketChangePercent": -1.15,
-    "fulldayPrice": 243.23,
-    "fulldayChange": -2.83,
-    "fulldayChangePercent": -1.15,
+    "regularMarketPrice": 240.08,
+    "regularMarketChangePercent": -1.295,
+    "fulldayPrice": 240.08,
+    "fulldayChange": -3.15,
+    "fulldayChangePercent": -1.295,
     "fiftyTwoWeekHigh": 271.69,
     "fiftyTwoWeekLow": 220.95,
     "longName": "Fidelity 500 Index",
@@ -1387,20 +1383,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1797325200,
-        "end": 1797345000,
+        "end": 1797431400,
+        "start": 1797411600,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1797345000,
-        "end": 1797368400,
+        "end": 1797454800,
+        "start": 1797431400,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1797368400,
-        "end": 1797382800,
+        "end": 1797469200,
+        "start": 1797454800,
         "gmtoffset": -18000
       }
     },
