@@ -1,7 +1,7 @@
 {
   "symbol": "ARE",
   "name": "Alexandria Real Estate Equities",
-  "updated": "2026-12-16T09:45:02.863338+00:00",
+  "updated": "2026-12-17T02:10:55.953167+00:00",
   "news": [
     {
       "title": "O'Melveny Guides $5B Alexandria Real Estate Credit Line - Law360",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-16",
-      "close": 46.97
-    },
     {
       "date": "2025-12-17",
       "close": 47.56
@@ -1354,6 +1350,10 @@
     {
       "date": "2026-12-14",
       "close": 38.88
+    },
+    {
+      "date": "2026-12-15",
+      "close": 39.35
     }
   ],
   "meta": {
@@ -1364,24 +1364,24 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 864826200,
-    "regularMarketTime": 1797368403,
+    "regularMarketTime": 1797454802,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 39.35,
-    "regularMarketChangePercent": 1.209,
-    "fulldayPrice": 39.305,
-    "fulldayChange": -0.045,
-    "fulldayChangePercent": -0.114,
+    "regularMarketPrice": 38.45,
+    "regularMarketChangePercent": -2.287,
+    "fulldayPrice": 38.45,
+    "fulldayChange": -0.4,
+    "fulldayChangePercent": -1.017,
     "fiftyTwoWeekHigh": 59.76,
     "fiftyTwoWeekLow": 37.4,
-    "regularMarketDayHigh": 40.06,
-    "regularMarketDayLow": 38.31,
-    "regularMarketVolume": 4078693,
+    "regularMarketDayHigh": 38.92,
+    "regularMarketDayLow": 37.99,
+    "regularMarketVolume": 3942818,
     "longName": "Alexandria Real Estate Equities, Inc.",
     "shortName": "Alexandria Real Estate Equities",
-    "chartPreviousClose": 47.41,
+    "chartPreviousClose": 46.97,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {

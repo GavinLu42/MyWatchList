@@ -1,7 +1,7 @@
 {
   "symbol": "FSAGX",
   "name": "Fidelity Select Gold Portfolio",
-  "updated": "2026-12-16T09:44:54.572394+00:00",
+  "updated": "2026-12-17T02:10:46.642941+00:00",
   "news": [
     {
       "title": "S&P 500 dips, Nasdaq higher after data shows moderate inflation rise - Reuters",
@@ -270,6 +270,13 @@
       "category": "company"
     },
     {
+      "title": "Fidelity Select Energy Portfolio (FSENX) stock price, news, quote and history - Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DNmxGdkFjNEtSZXU1Q0puRjNHZ3ZkbjBFOTBzMHpEVmtpTEJISjg4cWhrWWRIMzRGSmZ0ejl3cHRxcHF2RGFoWm4wUFJ2UFZwdXlV?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 19:18:45 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
       "title": "Equinox Gold Corp. (EQX) stock major holders - Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxMVgzeUZZVWxObk50NFBmY2ttakVSU2RqOFdMdnRmYVZSOFRIbHQ4ZFVRbzFUY2J0U0JxZm9wS0Njb0hBUVE2OHlPQnp2NmtkT0J2aWoxU09hb0E?oc=5",
       "pubDate": "Wed, 16 Dec 2020 14:30:16 GMT",
@@ -345,20 +352,9 @@
       "pubDate": "Wed, 10 Sep 2025 05:45:51 GMT",
       "source": "",
       "category": "company"
-    },
-    {
-      "title": "Skeena Resources Limited (SKE) Stock Major Holders - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GQ3RRMzIzM0ZreTdMTjJhb293dFZ6ZHZkbU5PdmRnS2U3NnRESjJnR2kwdTJjV05xR2NpM3h1V2hhLWdHWUNOY2VzbTJrNU9zYWNoMklYZ1VFbGs?oc=5",
-      "pubDate": "Wed, 10 Nov 2021 21:37:00 GMT",
-      "source": "",
-      "category": "company"
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-16",
-      "close": 58.67
-    },
     {
       "date": "2025-12-17",
       "close": 59.01
@@ -1354,6 +1350,10 @@
     {
       "date": "2026-12-14",
       "close": 53.0
+    },
+    {
+      "date": "2026-12-15",
+      "close": 53.27
     }
   ],
   "meta": {
@@ -1364,39 +1364,39 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 503591400,
-    "regularMarketTime": 1797382950,
+    "regularMarketTime": 1797469337,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 53.27,
-    "regularMarketChangePercent": 0.509,
-    "fulldayPrice": 53.27,
-    "fulldayChange": 0.27,
-    "fulldayChangePercent": 0.509,
+    "regularMarketPrice": 52.96,
+    "regularMarketChangePercent": -0.582,
+    "fulldayPrice": 52.96,
+    "fulldayChange": -0.31,
+    "fulldayChangePercent": -0.582,
     "fiftyTwoWeekHigh": 79.83,
     "fiftyTwoWeekLow": 47.4,
     "longName": "Fidelity Select Gold",
     "shortName": "Fidelity Select Gold Pt",
-    "chartPreviousClose": 59.03,
+    "chartPreviousClose": 58.67,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1797411600,
         "end": 1797431400,
+        "start": 1797411600,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1797431400,
         "end": 1797454800,
+        "start": 1797431400,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1797454800,
         "end": 1797469200,
+        "start": 1797454800,
         "gmtoffset": -18000
       }
     },

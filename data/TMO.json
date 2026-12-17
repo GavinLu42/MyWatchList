@@ -1,7 +1,7 @@
 {
   "symbol": "TMO",
   "name": "Thermo Fisher Scientific",
-  "updated": "2026-12-16T09:45:04.905568+00:00",
+  "updated": "2026-12-17T02:10:58.419532+00:00",
   "news": [
     {
       "title": "Thermo Fisher Scientific stock raises guidance and trades at EUR 596.90 - AD HOC NEWS",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-16",
-      "close": 570.16
-    },
     {
       "date": "2025-12-17",
       "close": 562.56
@@ -1354,6 +1350,10 @@
     {
       "date": "2026-12-14",
       "close": 672.39
+    },
+    {
+      "date": "2026-12-15",
+      "close": 662.67
     }
   ],
   "meta": {
@@ -1364,24 +1364,24 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 322151400,
-    "regularMarketTime": 1797368402,
+    "regularMarketTime": 1797454802,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 662.67,
-    "regularMarketChangePercent": -1.377,
-    "fulldayPrice": 660.466,
-    "fulldayChange": -2.204,
-    "fulldayChangePercent": -0.333,
+    "regularMarketPrice": 698.45,
+    "regularMarketChangePercent": 5.399,
+    "fulldayPrice": 698.01,
+    "fulldayChange": 35.34,
+    "fulldayChangePercent": 5.333,
     "fiftyTwoWeekHigh": 727.56,
     "fiftyTwoWeekLow": 435.27,
-    "regularMarketDayHigh": 676.45,
-    "regularMarketDayLow": 659.565,
-    "regularMarketVolume": 2030926,
+    "regularMarketDayHigh": 700.98,
+    "regularMarketDayLow": 651.91,
+    "regularMarketVolume": 2361166,
     "longName": "Thermo Fisher Scientific Inc.",
     "shortName": "Thermo Fisher Scientific Inc",
-    "chartPreviousClose": 575.91,
+    "chartPreviousClose": 570.16,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
