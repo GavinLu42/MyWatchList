@@ -1,7 +1,7 @@
 {
   "symbol": "FSAGX",
   "name": "Fidelity Select Gold Portfolio",
-  "updated": "2026-12-17T02:10:46.642941+00:00",
+  "updated": "2026-12-18T01:21:04.402168+00:00",
   "news": [
     {
       "title": "S&P 500 dips, Nasdaq higher after data shows moderate inflation rise - Reuters",
@@ -284,6 +284,13 @@
       "category": "company"
     },
     {
+      "title": "Former portfolio manager sues Fidelity after leaving for Michael Dell's family office - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOXExQ2FaOGtTX1Bna2t4QWxLYkhLVTJZeWNsTkhlN1MwTEI2SW1MMVhLRG1hbzB5eUZlbXlTNEhuVy1LLXdFX0dSSVUzMTUzZEtNNko2REV5SGRtYS1sTDJ0em04NXM5U2h2aVdzTkVhMDFiTDI1VzB1TW9URWZNbEwwamxNbVhyZF9HeXNJZXAtTHZoTWRNckMwX3lyTlAyeEo3QXNWc0E3ajlkNW9HZlpKT0Z6RHM4VFNjeVVfS0J2cEFxSXJuZEQ1ZVpYQQ?oc=5",
+      "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
       "title": "Montage Gold Corp. (MAU.TO) stock major holders - Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oZy1hWE1sZHBCQ3N5cWVwd2x1LVQzbDVSRU1rbEk4TW5pM0NURDJrT3RfRUt3T2tMeEpWTHNZT1lvX0FCYUg0T1NEcEoxd1luREVVSWxISndMdjd2S0NV?oc=5",
       "pubDate": "Wed, 14 May 2025 04:50:54 GMT",
@@ -345,20 +352,9 @@
       "pubDate": "Wed, 11 Dec 2024 08:00:00 GMT",
       "source": "",
       "category": "company"
-    },
-    {
-      "title": "Rio2 Limited (RIO.TO) Stock Major Holders - Yahoo Finance - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91dlhvMWFYVXRQejNPbnJ5cmh2dW83VlhSYVN6QXl2dEtRNTYwVGVERGdoazVZLVQwS1BtcFFTbmVtVlpNRXZJbC1NZWNHUUR4dnlBVHRvam56VmtoZ2FV?oc=5",
-      "pubDate": "Wed, 10 Sep 2025 05:45:51 GMT",
-      "source": "",
-      "category": "company"
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-17",
-      "close": 59.01
-    },
     {
       "date": "2025-12-18",
       "close": 59.18
@@ -1354,6 +1350,10 @@
     {
       "date": "2026-12-15",
       "close": 53.27
+    },
+    {
+      "date": "2026-12-16",
+      "close": 52.96
     }
   ],
   "meta": {
@@ -1364,39 +1364,39 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 503591400,
-    "regularMarketTime": 1797469337,
+    "regularMarketTime": 1797555760,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 52.96,
-    "regularMarketChangePercent": -0.582,
-    "fulldayPrice": 52.96,
-    "fulldayChange": -0.31,
-    "fulldayChangePercent": -0.582,
+    "regularMarketPrice": 54.06,
+    "regularMarketChangePercent": 2.077039,
+    "fulldayPrice": 54.06,
+    "fulldayChange": 1.1,
+    "fulldayChangePercent": 2.077039,
     "fiftyTwoWeekHigh": 79.83,
     "fiftyTwoWeekLow": 47.4,
     "longName": "Fidelity Select Gold",
     "shortName": "Fidelity Select Gold Pt",
-    "chartPreviousClose": 58.67,
+    "chartPreviousClose": 59.01,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1797431400,
-        "start": 1797411600,
+        "end": 1797517800,
+        "start": 1797498000,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1797454800,
-        "start": 1797431400,
+        "end": 1797541200,
+        "start": 1797517800,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1797469200,
-        "start": 1797454800,
+        "end": 1797555600,
+        "start": 1797541200,
         "gmtoffset": -18000
       }
     },

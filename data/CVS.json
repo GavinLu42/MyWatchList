@@ -1,7 +1,7 @@
 {
   "symbol": "CVS",
   "name": "CVS Health",
-  "updated": "2026-12-17T02:10:51.381165+00:00",
+  "updated": "2026-12-18T01:21:08.393712+00:00",
   "news": [
     {
       "title": "Cvs Health Declares Quarterly Dividend - TradingView",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-17",
-      "close": 77.88
-    },
     {
       "date": "2025-12-18",
       "close": 77.79
@@ -1354,6 +1350,10 @@
     {
       "date": "2026-12-15",
       "close": 77.87
+    },
+    {
+      "date": "2026-12-16",
+      "close": 76.74
     }
   ],
   "meta": {
@@ -1364,42 +1364,42 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 99153000,
-    "regularMarketTime": 1797454802,
+    "regularMarketTime": 1797541202,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 76.74,
-    "regularMarketChangePercent": -1.451,
-    "fulldayPrice": 76.74,
-    "fulldayChange": -1.13,
-    "fulldayChangePercent": -1.451,
+    "regularMarketPrice": 78.27,
+    "regularMarketChangePercent": 1.994,
+    "fulldayPrice": 78.27,
+    "fulldayChange": 1.86,
+    "fulldayChangePercent": 2.424,
     "fiftyTwoWeekHigh": 110.68,
     "fiftyTwoWeekLow": 69.51,
-    "regularMarketDayHigh": 77.7,
-    "regularMarketDayLow": 75.28,
-    "regularMarketVolume": 16015734,
+    "regularMarketDayHigh": 78.29,
+    "regularMarketDayLow": 76.16,
+    "regularMarketVolume": 11292301,
     "longName": "CVS Health Corporation",
     "shortName": "CVS Health Corporation",
-    "chartPreviousClose": 78.29,
+    "chartPreviousClose": 77.88,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1797431400,
-        "start": 1797411600,
+        "end": 1797517800,
+        "start": 1797498000,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1797454800,
-        "start": 1797431400,
+        "end": 1797541200,
+        "start": 1797517800,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1797469200,
-        "start": 1797454800,
+        "end": 1797555600,
+        "start": 1797541200,
         "gmtoffset": -18000
       }
     },
