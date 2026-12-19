@@ -1,7 +1,7 @@
 {
   "symbol": "FXAIX",
   "name": "Fidelity 500 Index Fund",
-  "updated": "2026-12-18T01:21:02.243819+00:00",
+  "updated": "2026-12-19T01:07:53.363200+00:00",
   "news": [
     {
       "title": "Stock Market News From Sept. 30, 2026: Dow, S&P 500 Fall; Nasdaq Rises After PCE Inflation Data; Boeing, GameStop, Robinhood, Micron and More Movers - barrons.com",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-18",
-      "close": 235.91
-    },
     {
       "date": "2025-12-19",
       "close": 237.27
@@ -1354,6 +1350,10 @@
     {
       "date": "2026-12-16",
       "close": 242.9
+    },
+    {
+      "date": "2026-12-17",
+      "close": 250.66
     }
   ],
   "meta": {
@@ -1364,39 +1364,39 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 1304515800,
-    "regularMarketTime": 1797555762,
+    "regularMarketTime": 1797637620,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 250.66,
-    "regularMarketChangePercent": 3.19473,
-    "fulldayPrice": 250.66,
-    "fulldayChange": 7.76,
-    "fulldayChangePercent": 3.19473,
+    "regularMarketPrice": 253.47,
+    "regularMarketChangePercent": 1.121,
+    "fulldayPrice": 253.47,
+    "fulldayChange": 2.81,
+    "fulldayChangePercent": 1.121,
     "fiftyTwoWeekHigh": 271.69,
     "fiftyTwoWeekLow": 220.95,
     "longName": "Fidelity 500 Index",
     "shortName": "Fidelity 500 Index Fund",
-    "chartPreviousClose": 234.05,
+    "chartPreviousClose": 235.91,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1797517800,
-        "start": 1797498000,
+        "start": 1797584400,
+        "end": 1797604200,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1797541200,
-        "start": 1797517800,
+        "start": 1797604200,
+        "end": 1797627600,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1797555600,
-        "start": 1797541200,
+        "start": 1797627600,
+        "end": 1797642000,
         "gmtoffset": -18000
       }
     },
