@@ -1,7 +1,7 @@
 {
   "symbol": "ARE",
   "name": "Alexandria Real Estate Equities",
-  "updated": "2026-12-19T01:08:05.268058+00:00",
+  "updated": "2026-12-20T00:40:25.281098+00:00",
   "news": [
     {
       "title": "O'Melveny Guides $5B Alexandria Real Estate Credit Line - Law360",
@@ -1354,6 +1354,10 @@
     {
       "date": "2026-12-17",
       "close": 38.49
+    },
+    {
+      "date": "2026-12-18",
+      "close": 38.42
     }
   ],
   "meta": {

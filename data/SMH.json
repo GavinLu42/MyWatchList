@@ -1,7 +1,7 @@
 {
   "symbol": "SMH",
   "name": "VanEck Semiconductor ETF",
-  "updated": "2026-12-19T01:07:58.008662+00:00",
+  "updated": "2026-12-20T00:40:18.167227+00:00",
   "news": [
     {
       "title": "Micron's AI Earnings Surge Boosts Korean Semiconductor Hopes - chosun.com",
@@ -1354,6 +1354,10 @@
     {
       "date": "2026-12-17",
       "close": 468.28
+    },
+    {
+      "date": "2026-12-18",
+      "close": 470.61
     }
   ],
   "meta": {
@@ -1375,7 +1379,7 @@
     "fulldayChange": 2.68,
     "fulldayChangePercent": 0.572,
     "fiftyTwoWeekHigh": 671.83,
-    "fiftyTwoWeekLow": 350.31,
+    "fiftyTwoWeekLow": 357.77,
     "regularMarketDayHigh": 471.04,
     "regularMarketDayLow": 453.92,
     "regularMarketVolume": 9883031,
@@ -1386,20 +1390,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1797584400,
         "end": 1797604200,
+        "start": 1797584400,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1797604200,
         "end": 1797627600,
+        "start": 1797604200,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1797627600,
         "end": 1797642000,
+        "start": 1797627600,
         "gmtoffset": -18000
       }
     },
