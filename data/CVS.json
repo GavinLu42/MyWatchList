@@ -1,7 +1,7 @@
 {
   "symbol": "CVS",
   "name": "CVS Health",
-  "updated": "2026-12-20T00:40:20.494446+00:00",
+  "updated": "2026-12-21T01:03:11.885954+00:00",
   "news": [
     {
       "title": "Cvs Health Declares Quarterly Dividend - TradingView",
@@ -1375,7 +1375,7 @@
     "exchangeTimezoneName": "America/New_York",
     "regularMarketPrice": 79.01,
     "regularMarketChangePercent": 0.945,
-    "fulldayPrice": 79.01,
+    "fulldayPrice": 79.09,
     "fulldayChange": 0.86,
     "fulldayChangePercent": 1.099,
     "fiftyTwoWeekHigh": 110.68,
