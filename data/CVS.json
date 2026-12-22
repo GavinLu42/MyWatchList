@@ -1,7 +1,7 @@
 {
   "symbol": "CVS",
   "name": "CVS Health",
-  "updated": "2026-12-21T01:03:11.885954+00:00",
+  "updated": "2026-12-22T03:13:19.162938+00:00",
   "news": [
     {
       "title": "Cvs Health Declares Quarterly Dividend - TradingView",
@@ -158,6 +158,13 @@
       "category": "company"
     },
     {
+      "title": "Health100\u2122 Earns Industry Accreditation for Consumer Data Privacy and Security - CVS Health",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNnRWU2lGZmh6U0VidWZDM2M1bEJmMDhUTVZOMTA2YS1SdFVLbVpkak9ZSkNmOEU2T3VPTi1RSXNlRm50WmRYcW1uUTZ2Skltc2JrTEUxNmFuR1g2YlhhRnNOeUdqTmdvU3hiZjJLT1BPM1F3MDRQSU9uMjEyS19nTUJTSGc5RUI5b2E4Q3BCbEs2TTlkb3lPMDZoWUhrWHg1NDFFMkY1cjAyNWpYeWtIZDdCU1EtUGNfZWJveXNSREtWaFEySHk5OXhvSWhDbmRHRk9uem1VeDI3eDBybkE?oc=5",
+      "pubDate": "Wed, 29 Jul 2026 07:00:00 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
       "title": "SoundHound AI Expands MUSC Health\u2019s Emily AI Agent to Retail and Specialty Pharmacy Operations - Quiver Quantitative",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQkkwZzZfN1dzdWt1M0J3b3VjbzJIYS1ZSFNDN3NmVUc5U1lGa3Nlb0JkbzFFOTZGUXNwMm9NZ05zRnVWWEZvY2xjLUR4Rzd6LWFibjVqNGVmdDZpRzR3am1mdDg1RlRfSEVFMHBPYk5acFZjWjBoMURIYnE0UWhZMEVLWEpSbTU0UWh6b1VVUDM0U1JSeDd5bE9jcDBEVTNZam1GdFdYNkVSRWJVYThEUVBmLWlrSXZEdUtHX0xGb3BsOWdHRS1ZTV9meDRZZWpT?oc=5",
       "pubDate": "Wed, 29 Jul 2026 07:00:00 GMT",
@@ -224,13 +231,6 @@
       "title": "UK sues CVS, accuses the pharmacy of RICO. University says it\u2019s owed $41 million - Lexington Herald Leader",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rTXhxQWgyTk5Vd2wzR2xBcjB0VDdTMGRodG5SWEFMdl9tYTExN2FkQk5GQmZ3dDJBMVgyemV2VG1nMDFubVlTUzZCQTJEOElfc3Z5c2N5MW5kSFJfWmtBNzhHc0JodlpDRjM4dE1QN0zSAXBBVV95cUxOTThUUmRUVmVTMFdCbkQ4cE9SWVpyZGdnclk1OG1UdC1zdE13Qjl6N3VheWltZDROSVNXLXZERVBQeTE5MXp3QTFJR29MZF9PWWVHVl8wX1lqM0RZVm9kclRydGN1QzdWSjR2amZNakQ2?oc=5",
       "pubDate": "Wed, 28 Oct 2026 17:40:00 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
-      "title": "CVS Health upgraded to buy with $115 target on strong turnaround and dividend safety. - Pluang",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ0JwS0NhRnFrYjlITXh4MlVJWlVaclBNTWRXQTBwY1hIUUpSeTlKWmtNd0VJeXJsd1lqU0I4eUZPTmRWRjEwSXdtYXRHOVJIbVRjVVpQR0pRTVQtYmRnSGVRM3NSaWY1VTJRbTVMSkxrVXpjeDVVdkF4Um9DSkUzbmY1TFM4T2k5MEJ3aUFMMW80dkREV0tFZXdERUNtOTkwcFpJUnJmZEZQLTg?oc=5",
-      "pubDate": "Wed, 28 Oct 2026 16:44:58 GMT",
       "source": "",
       "category": "company"
     },
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-19",
-      "close": 77.72
-    },
     {
       "date": "2025-12-22",
       "close": 78.36
@@ -1358,6 +1354,10 @@
     {
       "date": "2026-12-18",
       "close": 79.01
+    },
+    {
+      "date": "2026-12-21",
+      "close": 79.11
     }
   ],
   "meta": {
@@ -1368,42 +1368,42 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 99153000,
-    "regularMarketTime": 1797627602,
+    "regularMarketTime": 1797886802,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 79.01,
-    "regularMarketChangePercent": 0.945,
-    "fulldayPrice": 79.09,
-    "fulldayChange": 0.86,
-    "fulldayChangePercent": 1.099,
+    "regularMarketPrice": 79.11,
+    "regularMarketChangePercent": 0.127,
+    "fulldayPrice": 79.11,
+    "fulldayChange": -0.07,
+    "fulldayChangePercent": -0.088,
     "fiftyTwoWeekHigh": 110.68,
     "fiftyTwoWeekLow": 69.51,
-    "regularMarketDayHigh": 79.1,
-    "regularMarketDayLow": 78.0,
-    "regularMarketVolume": 24329600,
+    "regularMarketDayHigh": 79.41,
+    "regularMarketDayLow": 77.64,
+    "regularMarketVolume": 9907463,
     "longName": "CVS Health Corporation",
     "shortName": "CVS Health Corporation",
-    "chartPreviousClose": 77.79,
+    "chartPreviousClose": 77.72,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1797604200,
-        "start": 1797584400,
+        "start": 1797843600,
+        "end": 1797863400,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1797627600,
-        "start": 1797604200,
+        "start": 1797863400,
+        "end": 1797886800,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1797642000,
-        "start": 1797627600,
+        "start": 1797886800,
+        "end": 1797901200,
         "gmtoffset": -18000
       }
     },

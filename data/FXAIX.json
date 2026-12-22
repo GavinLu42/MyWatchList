@@ -1,7 +1,7 @@
 {
   "symbol": "FXAIX",
   "name": "Fidelity 500 Index Fund",
-  "updated": "2026-12-21T01:03:05.538450+00:00",
+  "updated": "2026-12-22T03:13:12.413104+00:00",
   "news": [
     {
       "title": "Stock Market News From Sept. 30, 2026: Dow, S&P 500 Fall; Nasdaq Rises After PCE Inflation Data; Boeing, GameStop, Robinhood, Micron and More Movers - barrons.com",
@@ -347,18 +347,14 @@
       "category": "company"
     },
     {
-      "title": "If You Invest $200 per Month in the S&P 500 Right Now, Here's What You Might Have After 30 Years - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdXZibngtdFhMUGpyWkxqQllGTjdPdVl4MWVGcm5zQjMtS1RmLVpRdFZHaWxVanRCTnpFOEhQemxpdkVha2FidmFjaDJtRGNGRWJ3SnJNeTFNdy12RHoxb1JuclVLbnAxR3NfS1lXSGEwY0RaMS1SczRKY0stdkRxRlNzQnplZnhtdkpvNlV1LWNiODlJczlHYw?oc=5",
-      "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
+      "title": "3 Great Broad-Market ETFs That Are Not Market-Weighted - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2RRcEx1QXBLU0lqeXVPdG1WS0wwTlA2Um9TLTBVLXBHZ0JuLTE4aUJsYUxheFU4VXdTMVRaSDlCaTRmZ1FHTy1pdHd2VTNoejNXYTI0eGwzSFhMTkFkSlN5X3FYUW4wNDJwVlVRWUs1emRkLUlJY0pGRU8yaUpJRXpOeE5IbHlzbGNjenE1b0Nza0tv?oc=5",
+      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
       "source": "",
       "category": "company"
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-19",
-      "close": 237.27
-    },
     {
       "date": "2025-12-22",
       "close": 238.82
@@ -1358,6 +1354,10 @@
     {
       "date": "2026-12-18",
       "close": 253.47
+    },
+    {
+      "date": "2026-12-21",
+      "close": 255.15
     }
   ],
   "meta": {
@@ -1368,39 +1368,39 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 1304515800,
-    "regularMarketTime": 1797642122,
+    "regularMarketTime": 1797901338,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 253.47,
-    "regularMarketChangePercent": 1.121,
-    "fulldayPrice": 253.47,
-    "fulldayChange": 2.81,
-    "fulldayChangePercent": 1.121,
+    "regularMarketPrice": 255.15,
+    "regularMarketChangePercent": 0.663,
+    "fulldayPrice": 255.15,
+    "fulldayChange": 1.68,
+    "fulldayChangePercent": 0.663,
     "fiftyTwoWeekHigh": 271.69,
     "fiftyTwoWeekLow": 220.95,
     "longName": "Fidelity 500 Index",
     "shortName": "Fidelity 500 Index Fund",
-    "chartPreviousClose": 235.91,
+    "chartPreviousClose": 237.27,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1797604200,
-        "start": 1797584400,
+        "start": 1797843600,
+        "end": 1797863400,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1797627600,
-        "start": 1797604200,
+        "start": 1797863400,
+        "end": 1797886800,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1797642000,
-        "start": 1797627600,
+        "start": 1797886800,
+        "end": 1797901200,
         "gmtoffset": -18000
       }
     },
