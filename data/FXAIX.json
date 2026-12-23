@@ -1,7 +1,7 @@
 {
   "symbol": "FXAIX",
   "name": "Fidelity 500 Index Fund",
-  "updated": "2026-12-22T03:13:12.413104+00:00",
+  "updated": "2026-12-23T02:04:17.488690+00:00",
   "news": [
     {
       "title": "Stock Market News From Sept. 30, 2026: Dow, S&P 500 Fall; Nasdaq Rises After PCE Inflation Data; Boeing, GameStop, Robinhood, Micron and More Movers - barrons.com",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-22",
-      "close": 238.82
-    },
     {
       "date": "2025-12-23",
       "close": 239.9
@@ -1368,39 +1364,39 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 1304515800,
-    "regularMarketTime": 1797901338,
+    "regularMarketTime": 1797987755,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 255.15,
-    "regularMarketChangePercent": 0.663,
-    "fulldayPrice": 255.15,
-    "fulldayChange": 1.68,
-    "fulldayChangePercent": 0.663,
+    "regularMarketPrice": 254.07,
+    "regularMarketChangePercent": -0.42328,
+    "fulldayPrice": 254.07,
+    "fulldayChange": -1.08,
+    "fulldayChangePercent": -0.42328,
     "fiftyTwoWeekHigh": 271.69,
     "fiftyTwoWeekLow": 220.95,
     "longName": "Fidelity 500 Index",
     "shortName": "Fidelity 500 Index Fund",
-    "chartPreviousClose": 237.27,
+    "chartPreviousClose": 238.82,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1797843600,
-        "end": 1797863400,
+        "start": 1797930000,
+        "end": 1797949800,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1797863400,
-        "end": 1797886800,
+        "start": 1797949800,
+        "end": 1797973200,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1797886800,
-        "end": 1797901200,
+        "start": 1797973200,
+        "end": 1797987600,
         "gmtoffset": -18000
       }
     },

@@ -1,7 +1,7 @@
 {
   "symbol": "ARE",
   "name": "Alexandria Real Estate Equities",
-  "updated": "2026-12-22T03:13:24.004336+00:00",
+  "updated": "2026-12-23T02:04:28.330554+00:00",
   "news": [
     {
       "title": "O'Melveny Guides $5B Alexandria Real Estate Credit Line - Law360",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-22",
-      "close": 48.62
-    },
     {
       "date": "2025-12-23",
       "close": 48.07
@@ -1368,42 +1364,42 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 864826200,
-    "regularMarketTime": 1797886803,
+    "regularMarketTime": 1797973203,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 39.38,
-    "regularMarketChangePercent": 2.499,
-    "fulldayPrice": 39.0,
-    "fulldayChange": 0.58,
-    "fulldayChangePercent": 1.51,
+    "regularMarketPrice": 38.85,
+    "regularMarketChangePercent": -1.346,
+    "fulldayPrice": 38.85,
+    "fulldayChange": 0.61,
+    "fulldayChangePercent": 1.549,
     "fiftyTwoWeekHigh": 59.76,
     "fiftyTwoWeekLow": 37.4,
-    "regularMarketDayHigh": 40.3,
-    "regularMarketDayLow": 38.27,
-    "regularMarketVolume": 4611978,
+    "regularMarketDayHigh": 39.572,
+    "regularMarketDayLow": 38.47,
+    "regularMarketVolume": 3326617,
     "longName": "Alexandria Real Estate Equities, Inc.",
     "shortName": "Alexandria Real Estate Equities",
-    "chartPreviousClose": 47.94,
+    "chartPreviousClose": 48.62,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1797843600,
-        "end": 1797863400,
+        "start": 1797930000,
+        "end": 1797949800,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1797863400,
-        "end": 1797886800,
+        "start": 1797949800,
+        "end": 1797973200,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1797886800,
-        "end": 1797901200,
+        "start": 1797973200,
+        "end": 1797987600,
         "gmtoffset": -18000
       }
     },
