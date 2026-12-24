@@ -1,7 +1,7 @@
 {
   "symbol": "TMO",
   "name": "Thermo Fisher Scientific",
-  "updated": "2026-12-23T02:04:30.603207+00:00",
+  "updated": "2026-12-24T02:21:41.911224+00:00",
   "news": [
     {
       "title": "Thermo Fisher Scientific stock raises guidance and trades at EUR 596.90 - AD HOC NEWS",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-23",
-      "close": 579.94
-    },
     {
       "date": "2025-12-24",
       "close": 579.12
@@ -1354,6 +1350,10 @@
     {
       "date": "2026-12-21",
       "close": 721.57
+    },
+    {
+      "date": "2026-12-22",
+      "close": 718.05
     }
   ],
   "meta": {
@@ -1364,42 +1364,42 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 322151400,
-    "regularMarketTime": 1797973202,
+    "regularMarketTime": 1798059602,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 718.05,
-    "regularMarketChangePercent": -0.488,
-    "fulldayPrice": 719.0,
-    "fulldayChange": -2.57,
-    "fulldayChangePercent": -0.356,
+    "regularMarketPrice": 719.78,
+    "regularMarketChangePercent": 0.241,
+    "fulldayPrice": 717.9,
+    "fulldayChange": -0.15,
+    "fulldayChangePercent": -0.021,
     "fiftyTwoWeekHigh": 727.56,
     "fiftyTwoWeekLow": 435.27,
-    "regularMarketDayHigh": 727.072,
-    "regularMarketDayLow": 715.3,
-    "regularMarketVolume": 1386467,
+    "regularMarketDayHigh": 723.67,
+    "regularMarketDayLow": 715.822,
+    "regularMarketVolume": 993264,
     "longName": "Thermo Fisher Scientific Inc.",
     "shortName": "Thermo Fisher Scientific Inc",
-    "chartPreviousClose": 575.7,
+    "chartPreviousClose": 579.94,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1797949800,
-        "start": 1797930000,
+        "end": 1798036200,
+        "start": 1798016400,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1797973200,
-        "start": 1797949800,
+        "end": 1798059600,
+        "start": 1798036200,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1797987600,
-        "start": 1797973200,
+        "end": 1798074000,
+        "start": 1798059600,
         "gmtoffset": -18000
       }
     },
