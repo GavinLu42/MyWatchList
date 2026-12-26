@@ -1,7 +1,7 @@
 {
   "symbol": "FSAGX",
   "name": "Fidelity Select Gold Portfolio",
-  "updated": "2026-12-25T02:21:16.647378+00:00",
+  "updated": "2026-12-26T02:10:06.183399+00:00",
   "news": [
     {
       "title": "S&P 500 dips, Nasdaq higher after data shows moderate inflation rise - Reuters",
@@ -1354,6 +1354,10 @@
     {
       "date": "2026-12-23",
       "close": 54.48
+    },
+    {
+      "date": "2026-12-24",
+      "close": 54.84
     }
   ],
   "meta": {
@@ -1383,20 +1387,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1798122600,
         "start": 1798102800,
+        "end": 1798122600,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1798135200,
         "start": 1798122600,
+        "end": 1798135200,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1798160400,
         "start": 1798135200,
+        "end": 1798160400,
         "gmtoffset": -18000
       }
     },
