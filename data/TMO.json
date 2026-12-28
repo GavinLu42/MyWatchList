@@ -1,7 +1,7 @@
 {
   "symbol": "TMO",
   "name": "Thermo Fisher Scientific",
-  "updated": "2026-12-27T01:19:51.780803+00:00",
+  "updated": "2026-12-28T01:59:56.762013+00:00",
   "news": [
     {
       "title": "Thermo Fisher Scientific stock raises guidance and trades at EUR 596.90 - AD HOC NEWS",
@@ -1375,7 +1375,7 @@
     "exchangeTimezoneName": "America/New_York",
     "regularMarketPrice": 728.27,
     "regularMarketChangePercent": 1.18,
-    "fulldayPrice": 728.27,
+    "fulldayPrice": 733.52,
     "fulldayChange": 8.49,
     "fulldayChangePercent": 1.18,
     "fiftyTwoWeekHigh": 728.27,
