@@ -1,7 +1,7 @@
 {
   "symbol": "CVS",
   "name": "CVS Health",
-  "updated": "2026-12-29T04:10:27.611195+00:00",
+  "updated": "2026-12-30T02:34:05.916859+00:00",
   "news": [
     {
       "title": "Cvs Health Declares Quarterly Dividend - TradingView",
@@ -105,6 +105,13 @@
       "title": "CVS Health stock trades at EUR 76.94 with plus 0.18 percent - AD HOC NEWS",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWFvc1pfTmdmYXhfbkJZMzRveFQwaldaWVg5Q2lOOE5DYzNqRVBEUnFqaldiMDl1eHpldmRuRUVYQVhKbnh5SlA0bEpJaU5wVmRnZE5BcWdneHg5TWF2eElHZHpWSFFkXzZ0aWpxWWhlb2dmQnpOYTFpVWlsNTZFbzNHLVc5c2JRNjJvUVJUdXA4SzRmY3NYa2tmMjlUZGR5QXh1QUJSMjdXZHZveHpwMWdNUE4zSzViNVdxbF9hdw?oc=5",
       "pubDate": "Wed, 30 Sep 2026 08:20:22 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
+      "title": "Better Dividend Stock for Retirees: CVS vs. Watermark Utilities - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYWVLdmZUa09TNmt3VkZkaUFpODVFQWdYT1hkS2VyVHAzUmxMck45U2RmR1Fob2JPUXk3TUkzVF83ZGRzeGR5b3NhYk50bWVtZEFVRWhyTlpPWE5xc3JUeEVrR3AzNXh2NEYtRlBZQ09JQXE4azB6dW50WXp1TFR0NDg1XzV6V0hyYWxoMlVLb1I?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 00:11:15 GMT",
       "source": "",
       "category": "company"
     },
@@ -224,13 +231,6 @@
       "title": "CVS Health names Tenneti president of Pharmacy and Consumer Wellness - Mass Market Retailers",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaThlM2VfT3Z5MFFIOTFTTzROc1M4dHp6eUlGa2w1Y1BxRmxra3hoUHUxdFRvMHhpOElGMW0yVW1rMUQ5MnR5R2RMOVowZmtONnpvcDNXOU1yUWRtem1NUF9ZWTF3c2dUNEN2QU9OeGdKUWZxTmt0bmtHVEFYNnBGTGZnblJXRFI2d0lqN1ozTnJVQURFVUdzZU9xelgtbDFtZGYw?oc=5",
       "pubDate": "Wed, 28 Oct 2026 19:15:40 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
-      "title": "UK sues CVS, accuses the pharmacy of RICO. University says it\u2019s owed $41 million - Lexington Herald Leader",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rTXhxQWgyTk5Vd2wzR2xBcjB0VDdTMGRodG5SWEFMdl9tYTExN2FkQk5GQmZ3dDJBMVgyemV2VG1nMDFubVlTUzZCQTJEOElfc3Z5c2N5MW5kSFJfWmtBNzhHc0JodlpDRjM4dE1QN0zSAXBBVV95cUxOTThUUmRUVmVTMFdCbkQ4cE9SWVpyZGdnclk1OG1UdC1zdE13Qjl6N3VheWltZDROSVNXLXZERVBQeTE5MXp3QTFJR29MZF9PWWVHVl8wX1lqM0RZVm9kclRydGN1QzdWSjR2amZNakQ2?oc=5",
-      "pubDate": "Wed, 28 Oct 2026 17:40:00 GMT",
       "source": "",
       "category": "company"
     },
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-29",
-      "close": 80.02
-    },
     {
       "date": "2025-12-30",
       "close": 79.85
@@ -1358,6 +1354,10 @@
     {
       "date": "2026-12-28",
       "close": 79.99
+    },
+    {
+      "date": "2026-12-29",
+      "close": 80.39
     }
   ],
   "meta": {
@@ -1368,42 +1368,42 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 99153000,
-    "regularMarketTime": 1798491602,
+    "regularMarketTime": 1798578002,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 79.99,
-    "regularMarketChangePercent": -0.547,
-    "fulldayPrice": 79.99,
-    "fulldayChange": 1.09,
-    "fulldayChangePercent": 1.374,
+    "regularMarketPrice": 80.39,
+    "regularMarketChangePercent": 0.5,
+    "fulldayPrice": 80.39,
+    "fulldayChange": 0.578,
+    "fulldayChangePercent": 0.723,
     "fiftyTwoWeekHigh": 110.68,
     "fiftyTwoWeekLow": 69.51,
-    "regularMarketDayHigh": 80.91,
-    "regularMarketDayLow": 79.72,
-    "regularMarketVolume": 6003654,
+    "regularMarketDayHigh": 80.92,
+    "regularMarketDayLow": 79.68,
+    "regularMarketVolume": 5395866,
     "longName": "CVS Health Corporation",
     "shortName": "CVS Health Corporation",
-    "chartPreviousClose": 79.61,
+    "chartPreviousClose": 80.02,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1798448400,
-        "end": 1798468200,
+        "start": 1798534800,
+        "end": 1798554600,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1798468200,
-        "end": 1798491600,
+        "start": 1798554600,
+        "end": 1798578000,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1798491600,
-        "end": 1798506000,
+        "start": 1798578000,
+        "end": 1798592400,
         "gmtoffset": -18000
       }
     },

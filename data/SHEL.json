@@ -1,7 +1,7 @@
 {
   "symbol": "SHEL",
   "name": "Shell plc",
-  "updated": "2026-12-29T04:10:29.564057+00:00",
+  "updated": "2026-12-30T02:34:08.039670+00:00",
   "news": [
     {
       "title": "Canadian Oil and Gas Industry on Track for Biggest Dealmaking Boom in a Decade, Analysts Say - energynow.ca",
@@ -263,6 +263,13 @@
       "category": "company"
     },
     {
+      "title": "Shell (SHEL) Jumps 0.7%, GF Score 70/100 - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hR29naHRIbHdMdk1UV0ctZGYyRUplVHVSdk1MSnhubmZCNTE4bXhqMVFvdkg1NVQ5ak5FZGo3U1gyM0ZSVF9PWm5GZ0ZnbjJEZTdUQkdnaW1NQUFJSmgyOXJ6OGlQMk9qcXJyejVIcDc1WTRYaHhsV3RYYnU0QQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 01:01:01 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
       "title": "Shell Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuNldDT2RKS2F3ODREZTB3dXpaX0VwRTc1cmZ2bVJlbnFwcko4T3YzT01sak53NDFtUXdOdVNYTURxT0JZQWtqVDNxampFTkF4c29zaUZoc2w1end2Szc1cjlydw?oc=5",
       "pubDate": "Wed, 29 Jul 2026 17:06:01 GMT",
@@ -345,20 +352,9 @@
       "pubDate": "Wed, 29 Jul 2026 07:00:00 GMT",
       "source": "",
       "category": "company"
-    },
-    {
-      "title": "Nigeria: Lifting the Lid: Internal documents expose Shell\u2019s negligent oil operations - Amnesty International",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xS0RJcy1WaDZEcU5tdG1lYkpKV01GbC1RRlFLR291TnhyRXJJRDhJcGowdTA4MXNrazVpS3VBSzlwenVZNEpxRjE5V1g3MjB3OHNQYzExVW5nbUtWa2dObnllX2JuYWM?oc=5",
-      "pubDate": "Wed, 29 Jul 2026 07:00:00 GMT",
-      "source": "",
-      "category": "company"
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-29",
-      "close": 73.12
-    },
     {
       "date": "2025-12-30",
       "close": 73.83
@@ -1368,42 +1364,42 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 447949800,
-    "regularMarketTime": 1798491602,
+    "regularMarketTime": 1798578002,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 98.52,
-    "regularMarketChangePercent": 0.479,
-    "fulldayPrice": 98.5,
-    "fulldayChange": -0.226,
-    "fulldayChangePercent": -0.232,
+    "regularMarketPrice": 99.25,
+    "regularMarketChangePercent": 0.741,
+    "fulldayPrice": 99.25,
+    "fulldayChange": 0.78,
+    "fulldayChangePercent": 0.792,
     "fiftyTwoWeekHigh": 109.37,
     "fiftyTwoWeekLow": 68.625,
-    "regularMarketDayHigh": 98.605,
-    "regularMarketDayLow": 98.13,
-    "regularMarketVolume": 3011397,
+    "regularMarketDayHigh": 99.76,
+    "regularMarketDayLow": 99.0,
+    "regularMarketVolume": 2664957,
     "longName": "Shell plc",
     "shortName": "Shell PLC",
-    "chartPreviousClose": 72.81,
+    "chartPreviousClose": 73.12,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1798468200,
-        "start": 1798448400,
+        "end": 1798554600,
+        "start": 1798534800,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1798491600,
-        "start": 1798468200,
+        "end": 1798578000,
+        "start": 1798554600,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1798506000,
-        "start": 1798491600,
+        "end": 1798592400,
+        "start": 1798578000,
         "gmtoffset": -18000
       }
     },

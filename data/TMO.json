@@ -1,7 +1,7 @@
 {
   "symbol": "TMO",
   "name": "Thermo Fisher Scientific",
-  "updated": "2026-12-29T04:10:33.649422+00:00",
+  "updated": "2026-12-30T02:34:12.147325+00:00",
   "news": [
     {
       "title": "Thermo Fisher Scientific stock raises guidance and trades at EUR 596.90 - AD HOC NEWS",
@@ -37,6 +37,13 @@
       "pubDate": "Wed, 30 Sep 2020 20:05:52 GMT",
       "source": "",
       "category": "sector"
+    },
+    {
+      "title": "Thermo Fisher Scientific (TMO) Jumps 0.3%, GF Score 83/100 - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUVDeDREYTMxNHdUOXdkRURqaDBRZGRHdFFoQXRFS2Q2dWlTdnVHZUIteTZZaTRBamplbmR6eVJBWjlNbG5QTUlPeFFTT09XUkRtSjVNOS1IaFFwMlVpV0g5YWhMc1RUZUpLUWEyQndpSXF4WmRjbGFiak03S284NjJxVzJGcDVWUE12eWxoUVQxTkgyYXc?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 01:44:49 GMT",
+      "source": "",
+      "category": "company"
     },
     {
       "title": "A Bold New Beginning for PE's Life Sciences & Diagnostic Units - Medical Device and Diagnostic industry",
@@ -256,13 +263,6 @@
       "category": "company"
     },
     {
-      "title": "Thermo Fisher scientific launches Gibco VaxEvo CD 293 Medium to advance adenovirus vaccine production - Manufacturing Chemist",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdjJpQU5KbXl2a1F4MDNiVURxYVpzdllWTDQtbi1uLXZFcEtwVVJhNUx2OTFmaWU4bHRFMEs0TmxyZzBzMWtCbm1HcmdoV2doSmVlREFYMnBSN1N4UHBQNnFJUEFJdnVxMGZKUUVwYy1zenFOQjhsTk0wcDdlWEpoOE5CRFJUN0hWNENWWjliSQ?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 11:16:29 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
       "title": "What Are Wall Street Analysts\u2019 Target Price for Danaher Stock? - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjV5RVNGSGRxcjFyc3BaZFcyVmhZWFNGaVVkd2VxNzNQQ1FBM3BNbzI0MFZRX2JqY2ktRkRHSjItUF9qWElsci1mcjNSSlBTNEZDMkZKUDBQVHZ3ZGFXMkhGTmxZd3ExUU9GSlhMMDl2UXQxWTFzQVVLN3FUeER5ZTFkTEszNFRiWXNIVTM0VjE5WWIwMFI2SnhIc1Q4ZVk?oc=5",
       "pubDate": "Wed, 25 Nov 2026 10:26:38 GMT",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-29",
-      "close": 585.07
-    },
     {
       "date": "2025-12-30",
       "close": 583.45
@@ -1358,6 +1354,10 @@
     {
       "date": "2026-12-28",
       "close": 727.25
+    },
+    {
+      "date": "2026-12-29",
+      "close": 729.65
     }
   ],
   "meta": {
@@ -1368,42 +1368,42 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 322151400,
-    "regularMarketTime": 1798491602,
+    "regularMarketTime": 1798578002,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 727.25,
-    "regularMarketChangePercent": -0.14,
-    "fulldayPrice": 726.5,
-    "fulldayChange": 8.49,
-    "fulldayChangePercent": 1.18,
-    "fiftyTwoWeekHigh": 729.68,
+    "regularMarketPrice": 729.65,
+    "regularMarketChangePercent": 0.33,
+    "fulldayPrice": 729.0,
+    "fulldayChange": 1.75,
+    "fulldayChangePercent": 0.241,
+    "fiftyTwoWeekHigh": 729.95,
     "fiftyTwoWeekLow": 435.27,
-    "regularMarketDayHigh": 729.68,
-    "regularMarketDayLow": 725.01,
-    "regularMarketVolume": 803386,
+    "regularMarketDayHigh": 729.95,
+    "regularMarketDayLow": 723.28,
+    "regularMarketVolume": 919763,
     "longName": "Thermo Fisher Scientific Inc.",
     "shortName": "Thermo Fisher Scientific Inc",
-    "chartPreviousClose": 580.74,
+    "chartPreviousClose": 585.07,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1798468200,
-        "start": 1798448400,
+        "start": 1798534800,
+        "end": 1798554600,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1798491600,
-        "start": 1798468200,
+        "start": 1798554600,
+        "end": 1798578000,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1798506000,
-        "start": 1798491600,
+        "start": 1798578000,
+        "end": 1798592400,
         "gmtoffset": -18000
       }
     },

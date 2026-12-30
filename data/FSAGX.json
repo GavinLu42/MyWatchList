@@ -1,7 +1,7 @@
 {
   "symbol": "FSAGX",
   "name": "Fidelity Select Gold Portfolio",
-  "updated": "2026-12-29T04:10:23.733391+00:00",
+  "updated": "2026-12-30T02:34:01.527436+00:00",
   "news": [
     {
       "title": "S&P 500 dips, Nasdaq higher after data shows moderate inflation rise - Reuters",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-29",
-      "close": 58.58
-    },
     {
       "date": "2025-12-30",
       "close": 59.13
@@ -1358,6 +1354,10 @@
     {
       "date": "2026-12-28",
       "close": 54.63
+    },
+    {
+      "date": "2026-12-29",
+      "close": 53.31
     }
   ],
   "meta": {
@@ -1368,39 +1368,39 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 503591400,
-    "regularMarketTime": 1798506159,
+    "regularMarketTime": 1798592493,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 54.63,
-    "regularMarketChangePercent": -0.383,
-    "fulldayPrice": 54.63,
-    "fulldayChange": -0.21,
-    "fulldayChangePercent": -0.383,
+    "regularMarketPrice": 53.31,
+    "regularMarketChangePercent": -2.416,
+    "fulldayPrice": 53.31,
+    "fulldayChange": -1.32,
+    "fulldayChangePercent": -2.416,
     "fiftyTwoWeekHigh": 79.83,
     "fiftyTwoWeekLow": 47.4,
     "longName": "Fidelity Select Gold",
     "shortName": "Fidelity Select Gold Pt",
-    "chartPreviousClose": 61.31,
+    "chartPreviousClose": 58.58,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "end": 1798468200,
-        "start": 1798448400,
+        "start": 1798534800,
+        "end": 1798554600,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "end": 1798491600,
-        "start": 1798468200,
+        "start": 1798554600,
+        "end": 1798578000,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "end": 1798506000,
-        "start": 1798491600,
+        "start": 1798578000,
+        "end": 1798592400,
         "gmtoffset": -18000
       }
     },
