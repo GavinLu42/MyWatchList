@@ -1,7 +1,7 @@
 {
   "symbol": "FXAIX",
   "name": "Fidelity 500 Index Fund",
-  "updated": "2026-12-30T02:33:59.357537+00:00",
+  "updated": "2026-12-31T02:23:13.463203+00:00",
   "news": [
     {
       "title": "Stock Market News From Sept. 30, 2026: Dow, S&P 500 Fall; Nasdaq Rises After PCE Inflation Data; Boeing, GameStop, Robinhood, Micron and More Movers - barrons.com",
@@ -291,6 +291,13 @@
       "category": "company"
     },
     {
+      "title": "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22 - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0dhUEFCT1U1c0pzVG9RUXNlSnJTMmNxVHNQakxwLXFyZVhzZnFUdTNCTHRoaWVYYlUyQ3N1b2c1RHBzUlN5QVFpa1BiaktYWWpZWndDb0JtZmJFTmxoaFphQV9Fa3l5dlhuXzZMLUxpNHU2elpCc2ZXYWZMZVJzNXR0eEZXQmxQU25fWk9fYmhiQ1JfZTQ1VUhVUWFXNTBMdzBaZHRxQVYwQUdyVklrbF9relEyS0hqVXdtckNhbmJVUXFEYWx0bQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 12:07:00 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
       "title": "The Best Large-Growth Funds and ETFs to Buy - Morningstar",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03VGJXQzh6cExhQmxYaVNwYTVUZWxOeTRUR2lPNm9ScGJGOUtKdHNXV1BrejJWYmZMT2x2YlEtTGkwOG80ZG5FWURqRVFFUlRuYnBIMHdKTERfUll6eE5YQzF5TURaMlBIaWVmYWVMVVFheTA4?oc=5",
       "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
@@ -345,20 +352,9 @@
       "pubDate": "Wed, 21 Oct 2026 14:29:28 GMT",
       "source": "",
       "category": "company"
-    },
-    {
-      "title": "3 Great Broad-Market ETFs That Are Not Market-Weighted - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2RRcEx1QXBLU0lqeXVPdG1WS0wwTlA2Um9TLTBVLXBHZ0JuLTE4aUJsYUxheFU4VXdTMVRaSDlCaTRmZ1FHTy1pdHd2VTNoejNXYTI0eGwzSFhMTkFkSlN5X3FYUW4wNDJwVlVRWUs1emRkLUlJY0pGRU8yaUpJRXpOeE5IbHlzbGNjenE1b0Nza0tv?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "source": "",
-      "category": "company"
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-30",
-      "close": 239.46
-    },
     {
       "date": "2025-12-31",
       "close": 237.72
@@ -1368,39 +1364,39 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 1304515800,
-    "regularMarketTime": 1798592495,
+    "regularMarketTime": 1798678949,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 256.72,
-    "regularMarketChangePercent": -0.342,
-    "fulldayPrice": 256.72,
-    "fulldayChange": -0.88,
-    "fulldayChangePercent": -0.342,
+    "regularMarketPrice": 254.57,
+    "regularMarketChangePercent": -0.837,
+    "fulldayPrice": 254.57,
+    "fulldayChange": -2.15,
+    "fulldayChangePercent": -0.837,
     "fiftyTwoWeekHigh": 271.69,
     "fiftyTwoWeekLow": 220.95,
     "longName": "Fidelity 500 Index",
     "shortName": "Fidelity 500 Index Fund",
-    "chartPreviousClose": 239.79,
+    "chartPreviousClose": 239.46,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1798534800,
-        "end": 1798554600,
+        "start": 1798621200,
+        "end": 1798641000,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1798554600,
-        "end": 1798578000,
+        "start": 1798641000,
+        "end": 1798664400,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1798578000,
-        "end": 1798592400,
+        "start": 1798664400,
+        "end": 1798678800,
         "gmtoffset": -18000
       }
     },

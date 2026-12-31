@@ -1,7 +1,7 @@
 {
   "symbol": "ARE",
   "name": "Alexandria Real Estate Equities",
-  "updated": "2026-12-30T02:34:10.153714+00:00",
+  "updated": "2026-12-31T02:23:23.590335+00:00",
   "news": [
     {
       "title": "O'Melveny Guides $5B Alexandria Real Estate Credit Line - Law360",
@@ -42,6 +42,13 @@
       "title": "Alexandria Real Estate Equities Inc To Go Ex-Dividend On September 30th, 2026 With 0.72 USD Dividend Per Share - Moomoo",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUlZVc2hhYkZ0U2VqZ0NWYVRLalhKMURJTzdaWnd5SlhCTl9jNnI0anVuV2tVeGtaRjktZmZmcnFUTVJCbHpLNHJzek5STkN2UDF3LWtNMndOZjRTRkFOTl9YUVJLbXByc0htYzVaMEpEeFRER2NNSmZpTkRrV0x0N0dkNGNQVzJrZE11czFtSzFuNWRqZ1dqLUQ0UWk4QTJvdFE?oc=5",
       "pubDate": "Wed, 30 Sep 2026 00:00:39 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
+      "title": "Evercore ISI downgrades Alexandria Real Estate, cuts target to $41 - scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZjBhZ29nVUYtUTc1cjhYWkllWnFid1p4Z19CcTJ4bk9HdG1YdHo1dkhZbzczNWJWclJqUmsxakVrMkJ2ay1uRnBJYW9RblJHYVlWMXRDMlpGVG5McjB6ZkdzZEpFQzBjTUxnQ1UwTldydjdJeXR0S2tCZy1lWGR5cW1xTDk0emUtQ1FGajFfMDk2dTRTcHR1dFFKLVVNa1plaVlKeVpBbDhIT0ZrYXhLNV9tclNaVWEyRDBfa1hBRVdRTE0?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 06:16:13 GMT",
       "source": "",
       "category": "company"
     },
@@ -221,13 +228,6 @@
       "category": "company"
     },
     {
-      "title": "Alexandria Real Estate Equities stock hits 52-week low at $39.40 - Investing.com Nigeria",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLU5rQnRTRGV5bGgyY2tLMkwzdGRhY28xVlBNZktBZ1I0ZEZ1SFZ0bUhVNDhISnVqNXRKSXhXUlBZcXFWWUZnT0l6Q2FQNTZ5MnNtdlk1WTdiUnZ6eGJ6V3pDV2xVVDVLa054bHE5Y2ZuakRIVmNlRzd5VV9JcE5TSm9IR2YyRzhGRjdZeEpNTHVCMnRpSnZvUnZELTdwUUxTYjV6aEc4RktVM2cyLXFucDBHTllxZk12c2c3NllLSQ?oc=5",
-      "pubDate": "Wed, 28 Oct 2026 16:34:05 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
       "title": "What the future of work looks like for life sciences companies - JLL",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObVlTMy0xQ0tlb0p1ZHVFengtWFRSV3RoSUJWaEVsNGtleVhPYW1YZzE5c0Fac2RldVRYNXJhV2xnbDM4RWZlel91SzdVQW8zcG1lYmZBcnl4S25CWVd4MklOdGpHc1N1Wk9mclI0Wlp0Wi1BRG1sMF8xRWtBQVpGcDNvaU9UeEo2MFppbUNn?oc=5",
       "pubDate": "Wed, 28 May 2025 07:00:00 GMT",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-30",
-      "close": 49.47
-    },
     {
       "date": "2025-12-31",
       "close": 48.94
@@ -1368,42 +1364,42 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 864826200,
-    "regularMarketTime": 1798578003,
+    "regularMarketTime": 1798664402,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 40.24,
-    "regularMarketChangePercent": -1.033,
-    "fulldayPrice": 40.24,
-    "fulldayChange": -0.42,
-    "fulldayChangePercent": -1.033,
+    "regularMarketPrice": 39.9,
+    "regularMarketChangePercent": -0.845,
+    "fulldayPrice": 39.9,
+    "fulldayChange": -0.41,
+    "fulldayChangePercent": -1.019,
     "fiftyTwoWeekHigh": 59.76,
     "fiftyTwoWeekLow": 37.4,
-    "regularMarketDayHigh": 40.64,
-    "regularMarketDayLow": 39.944,
-    "regularMarketVolume": 1645052,
+    "regularMarketDayHigh": 40.25,
+    "regularMarketDayLow": 39.515,
+    "regularMarketVolume": 2391809,
     "longName": "Alexandria Real Estate Equities, Inc.",
     "shortName": "Alexandria Real Estate Equities",
-    "chartPreviousClose": 49.17,
+    "chartPreviousClose": 49.47,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1798534800,
-        "end": 1798554600,
+        "end": 1798641000,
+        "start": 1798621200,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1798554600,
-        "end": 1798578000,
+        "end": 1798664400,
+        "start": 1798641000,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1798578000,
-        "end": 1798592400,
+        "end": 1798678800,
+        "start": 1798664400,
         "gmtoffset": -18000
       }
     },

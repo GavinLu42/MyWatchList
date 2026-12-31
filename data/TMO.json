@@ -1,7 +1,7 @@
 {
   "symbol": "TMO",
   "name": "Thermo Fisher Scientific",
-  "updated": "2026-12-30T02:34:12.147325+00:00",
+  "updated": "2026-12-31T02:23:25.528514+00:00",
   "news": [
     {
       "title": "Thermo Fisher Scientific stock raises guidance and trades at EUR 596.90 - AD HOC NEWS",
@@ -37,6 +37,20 @@
       "pubDate": "Wed, 30 Sep 2020 20:05:52 GMT",
       "source": "",
       "category": "sector"
+    },
+    {
+      "title": "Thermo Fisher Scientific Expands Cold Storage Portfolio with Enhanced Performance and Sustainability - Laboratory Talk",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOU85NGJTektJRzJIcGtLY2tYdE1JaTdZTUFsZC1NU0ExNzhqUnBITHJsTXExal8zd0Z5ZU1LVTQ1V3pLTUVSZC1fTlJJaUpNcVZEamR2cmlUc1d1UHJuQVBxX1BybG1GajQ2RXpXWVVYNnRFcDlKZUxINkVrVFRzVy1XSVdsS1ZUNzFJek1qaG8xcDVvVWN4aXRKMkl0dnhjZTB5S3lianRiQUFOQkpoMHNFMWtLdTVwel9yYzBRWDVsZUsyQzNobmJ6dHl4X1pjUEVxc3Zkc2VDcjQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 12:32:35 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
+      "title": "Should Investors Add TMO Stock to Their Portfolios Now? - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUNZYjJvZHVTTUJZd3dreU5vNjloQUZqdTNqdVFNbVl5SFNobGhzd2JlTnd1REtjbGM0b1FOVWktR2EzeDlJbTQ1bmtsaFM2dDBmOTlTaFhLZFZtbWRmeFo1aU5RV1VfS1ZUQ2dzNDRsT25YOV9iT2gtOUZIYkEwQnYzNzEzOVFsRjFOcmU5OWc3Qi04QndubXVHb2NnV2dsTlA3bmx0MHFYOXp1X3hN?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 12:22:00 GMT",
+      "source": "",
+      "category": "company"
     },
     {
       "title": "Thermo Fisher Scientific (TMO) Jumps 0.3%, GF Score 83/100 - GuruFocus",
@@ -249,20 +263,6 @@
       "category": "company"
     },
     {
-      "title": "Can Thermo Fisher (NYSE:TMO) Turn Attention Into Lasting Growth? - Kalkine Media",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTE1UR19panhnNVdTZW4zY0dMaV9DZ1lscnNDbEhoYmFTeExCanhTeTlweWZyVXpvRFJhYlpWcUVxellmdDM1RXdsY3pjZzRfMFAwTHZzazVUSTBHV0lJTVl4RXRCeUowa29MTm9YREs0R3F6SzRtT0RqSDZHQmxYODc4RktuOWJjc2VlNW9MSG02N2x3NThUNzBWRjlrRzJnVzVFSVBIVHpqdw?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 19:54:00 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
-      "title": "Thermo Fisher Scientific achieves first-of-its-kind FDA clearance for disease monitoring system - Med-Tech Insights",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0xMS05RdndhSUF1SldhSWhVbktPeUZOVDUxQWpGUlJOQ1FFbEducmNNTEdLNUFZUnJYTGRrSHdjaXNTMUMwX1gwQnFlOFJkd2RTRlB3T0FFcjhvMHg2OExYVWNwa2tMR25fc2RxbGtWS0t4bzZ0UlU5OU4tRTlCWVR3VjBkTzB2VTRjbkNEaTVtZXdCb2k3TFhDUFZkYmdiYWNVZUNSTEtGR05HdnNPSGQtc3RINE55S2M1dVZNeHdVTkE?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 11:51:50 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
       "title": "What Are Wall Street Analysts\u2019 Target Price for Danaher Stock? - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjV5RVNGSGRxcjFyc3BaZFcyVmhZWFNGaVVkd2VxNzNQQ1FBM3BNbzI0MFZRX2JqY2ktRkRHSjItUF9qWElsci1mcjNSSlBTNEZDMkZKUDBQVHZ3ZGFXMkhGTmxZd3ExUU9GSlhMMDl2UXQxWTFzQVVLN3FUeER5ZTFkTEszNFRiWXNIVTM0VjE5WWIwMFI2SnhIc1Q4ZVk?oc=5",
       "pubDate": "Wed, 25 Nov 2026 10:26:38 GMT",
@@ -355,10 +355,6 @@
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-30",
-      "close": 583.45
-    },
     {
       "date": "2025-12-31",
       "close": 579.45
@@ -1368,42 +1364,42 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 322151400,
-    "regularMarketTime": 1798578002,
+    "regularMarketTime": 1798664402,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 729.65,
-    "regularMarketChangePercent": 0.33,
-    "fulldayPrice": 729.0,
-    "fulldayChange": 1.75,
-    "fulldayChangePercent": 0.241,
-    "fiftyTwoWeekHigh": 729.95,
+    "regularMarketPrice": 724.79,
+    "regularMarketChangePercent": -0.666,
+    "fulldayPrice": 722.67,
+    "fulldayChange": -6.98,
+    "fulldayChangePercent": -0.957,
+    "fiftyTwoWeekHigh": 731.84,
     "fiftyTwoWeekLow": 435.27,
-    "regularMarketDayHigh": 729.95,
-    "regularMarketDayLow": 723.28,
-    "regularMarketVolume": 919763,
+    "regularMarketDayHigh": 731.84,
+    "regularMarketDayLow": 721.39,
+    "regularMarketVolume": 1286719,
     "longName": "Thermo Fisher Scientific Inc.",
     "shortName": "Thermo Fisher Scientific Inc",
-    "chartPreviousClose": 585.07,
+    "chartPreviousClose": 583.45,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1798534800,
-        "end": 1798554600,
+        "start": 1798621200,
+        "end": 1798641000,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1798554600,
-        "end": 1798578000,
+        "start": 1798641000,
+        "end": 1798664400,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1798578000,
-        "end": 1798592400,
+        "start": 1798664400,
+        "end": 1798678800,
         "gmtoffset": -18000
       }
     },

@@ -1,7 +1,7 @@
 {
   "symbol": "FSAGX",
   "name": "Fidelity Select Gold Portfolio",
-  "updated": "2026-12-30T02:34:01.527436+00:00",
+  "updated": "2026-12-31T02:23:15.497675+00:00",
   "news": [
     {
       "title": "S&P 500 dips, Nasdaq higher after data shows moderate inflation rise - Reuters",
@@ -142,6 +142,20 @@
       "pubDate": "Wed, 30 Sep 2026 16:49:17 GMT",
       "source": "",
       "category": "sector"
+    },
+    {
+      "title": "Fidelity Select Utilities Portfolio Q3 2026 Commentary (FSUTX) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRzMzRGIycjI2b3lnR25tdnkzUXRJVzB6bUdaZTVNaGszRWdrZFAtcEVyNkNOejdRQW55N0lXUXA0VGpwRXA3VE8tRE96Qkc0RkpwTWpwTjFGVE01ZjZ3M1dTZ1l3QVdGQVJURV9udjN4QWFGMU0wVi05LUo2UG55NHN0c3loRXNyQWdRd0JkMklzZjlfX2haVEljdw?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 11:05:00 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
+      "title": "Fidelity Select Technology Portfolio Q3 2026 Commentary (FSPTX) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmVDeFFEUmpNRi1OVUVPdnpTeE9ZQlRHeWNOZjBXbGlhTWt4R2tLMEc4QlN6QmVPRlNtMmtldFVHVDcyZHdyT3RVQVVPaTR5b0lkN0cyT0FzTFJxbUFocGU2bXY3MnZXMTFucndBOVJON0tYYzI4RUNQeWVxamRCTjc2cXJvRnRPanFFcXFXNm5RMzdHVlE4QVZVYjQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 05:50:00 GMT",
+      "source": "",
+      "category": "company"
     },
     {
       "title": "The price of gold today, July 29, 2026 \u2014 and the best places to buy - cnbc.com",
@@ -338,27 +352,9 @@
       "pubDate": "Wed, 11 Dec 2024 08:00:00 GMT",
       "source": "",
       "category": "company"
-    },
-    {
-      "title": "FSAGX Fund Price and Chart \u2014 NASDAQ:FSAGX - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xNzVPU01mXzBhVVd3YUZldlFLdkMxaGNIbjU4Vk55YXZQdnZOeVI0YnhFUmM2UHpJUUJkbUpvNEFSUDVHQWh1ZlptNFNQX2o2emdRSVh1RWMwN1lhcUE?oc=5",
-      "pubDate": "Wed, 11 Dec 2024 08:00:00 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
-      "title": "Is Fidelity Select Gold Portfolio (FSAGX) a Strong Mutual Fund Pick Right Now? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYXhEelRaX3hVQXlOVjFtRXRYODFycWlRWHdpZkZqLWowMnF1RjhhMVFiSEM0TGtROXJodkFfOGplYUxQS3dQbkpIQl81ZG8wMW5VcTlZMmtzNTF3bXVBeVp3TmlNQ2JUUDlfMEZCS1JHS3hnUEhXLUZsZjRkbkJaTmNRc0RXVXFuQTJiVVVSTmZyR2xWbEh4TmQ3dDUzZmlQV19QVFlQaEE0RmtvRnJ5cElrTGl2UmFlem1uWlQ0Nm1BN3hZVjhlVG84Zw?oc=5",
-      "pubDate": "Wed, 11 Dec 2024 08:00:00 GMT",
-      "source": "",
-      "category": "company"
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-30",
-      "close": 59.13
-    },
     {
       "date": "2025-12-31",
       "close": 58.46
@@ -1368,39 +1364,39 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 503591400,
-    "regularMarketTime": 1798592493,
+    "regularMarketTime": 1798678947,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 53.31,
-    "regularMarketChangePercent": -2.416,
-    "fulldayPrice": 53.31,
-    "fulldayChange": -1.32,
-    "fulldayChangePercent": -2.416,
+    "regularMarketPrice": 52.33,
+    "regularMarketChangePercent": -1.838,
+    "fulldayPrice": 52.33,
+    "fulldayChange": -0.98,
+    "fulldayChangePercent": -1.838,
     "fiftyTwoWeekHigh": 79.83,
     "fiftyTwoWeekLow": 47.4,
     "longName": "Fidelity Select Gold",
     "shortName": "Fidelity Select Gold Pt",
-    "chartPreviousClose": 58.58,
+    "chartPreviousClose": 59.13,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1798534800,
-        "end": 1798554600,
+        "start": 1798621200,
+        "end": 1798641000,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1798554600,
-        "end": 1798578000,
+        "start": 1798641000,
+        "end": 1798664400,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1798578000,
-        "end": 1798592400,
+        "start": 1798664400,
+        "end": 1798678800,
         "gmtoffset": -18000
       }
     },
