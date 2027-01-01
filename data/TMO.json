@@ -1,7 +1,7 @@
 {
   "symbol": "TMO",
   "name": "Thermo Fisher Scientific",
-  "updated": "2026-12-31T02:23:25.528514+00:00",
+  "updated": "2027-01-01T02:35:11.591190+00:00",
   "news": [
     {
       "title": "Thermo Fisher Scientific stock raises guidance and trades at EUR 596.90 - AD HOC NEWS",
@@ -49,6 +49,13 @@
       "title": "Should Investors Add TMO Stock to Their Portfolios Now? - TradingView",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUNZYjJvZHVTTUJZd3dreU5vNjloQUZqdTNqdVFNbVl5SFNobGhzd2JlTnd1REtjbGM0b1FOVWktR2EzeDlJbTQ1bmtsaFM2dDBmOTlTaFhLZFZtbWRmeFo1aU5RV1VfS1ZUQ2dzNDRsT25YOV9iT2gtOUZIYkEwQnYzNzEzOVFsRjFOcmU5OWc3Qi04QndubXVHb2NnV2dsTlA3bmx0MHFYOXp1X3hN?oc=5",
       "pubDate": "Wed, 30 Dec 2026 12:22:00 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
+      "title": "Thermo Fisher Scientific Inc (TN8.HA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ockVqZVdwOG5mTk5DUWEzM1g5dV9OdW5neGw3RWRhblNaaXV5dEtKM015eFBxUk5mdVdVcTJLNm1mY3hVTHQ5RjFRaDFKRGlWNTZRQQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 07:18:21 GMT",
       "source": "",
       "category": "company"
     },
@@ -256,13 +263,6 @@
       "category": "company"
     },
     {
-      "title": "Thermo Fisher Scientific Inc. stock falls Wednesday, underperforms market - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWGFzbGQta1pkWFRVa1M4MEJpMktiNnhhR0pXTVdPWjE1QWNmWXAwYU1LOGhJX0FJRmU0UFQxTThYc3JhR3hCY1pjeTV1UjZVV0JnMXhZQVUxbnVKZnN6VkNyNVM0SXhMUXNIZXFVVjFiRHRrVV9pN29yVWlKQnFVTHB4TnpVWFJpWVlzcDZrSEpBVnJ6Uy10aV9DSUkwcDJ6X0UxQ2ZPai03a21nM05TVTdUNm5Hd255Ynp0QllSRTN4cTdCSEVDUVo1TQ?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 21:34:00 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
       "title": "What Are Wall Street Analysts\u2019 Target Price for Danaher Stock? - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjV5RVNGSGRxcjFyc3BaZFcyVmhZWFNGaVVkd2VxNzNQQ1FBM3BNbzI0MFZRX2JqY2ktRkRHSjItUF9qWElsci1mcjNSSlBTNEZDMkZKUDBQVHZ3ZGFXMkhGTmxZd3ExUU9GSlhMMDl2UXQxWTFzQVVLN3FUeER5ZTFkTEszNFRiWXNIVTM0VjE5WWIwMFI2SnhIc1Q4ZVk?oc=5",
       "pubDate": "Wed, 25 Nov 2026 10:26:38 GMT",
@@ -347,18 +347,14 @@
       "category": "sector"
     },
     {
-      "title": "Life Science Tools Market Size, Share, Growth & Industry Forecast 2035 - Research Nester",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CNWp1ZHFZRk14Rl9uUjdoalRjbTRHRU04bkJIQWFkSlM5bUNLczBRZmlpcThsSmNITHR4ODdvZ09NVXVJTS1GX3FzSk9zRGI5UWdsMi1tZ3ozbXY5RTJ6TnFXUDRMS0ZxQUJ0NjhLb3loRWxqR1NQMw?oc=5",
-      "pubDate": "Wed, 17 Sep 2025 07:00:00 GMT",
+      "title": "Life Sciences M&A Trends Report 2026 - Deloitte",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWhPMVFMZFFqSkp5dDNSZU16LTJ0VTAxenNIZWktOElCM1dndkVHZmVfemhTOVh0QlVKeDRvaVlnZ1JpdnVpRV95cDA1UTRBRnVLbXR6dDl6S2lsUi1TTWNxNXRqSXU5NnVpcGxERnAzT0p4dXpISTdlRUxFSTRXTUk5SVF0VERxUkx0bHI4ejJPUEhKMUJIaHhWS1gtQzJWQ2tFZjhabzVaMTVBcEVDTUdwc29kc1dJWWcyOTJxeWN2WkhvWU1jYQ?oc=5",
+      "pubDate": "Wed, 18 Jun 2025 14:13:02 GMT",
       "source": "",
       "category": "sector"
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-31",
-      "close": 579.45
-    },
     {
       "date": "2026-01-02",
       "close": 592.51
@@ -1354,6 +1350,14 @@
     {
       "date": "2026-12-29",
       "close": 729.65
+    },
+    {
+      "date": "2026-12-30",
+      "close": 724.79
+    },
+    {
+      "date": "2026-12-31",
+      "close": 720.36
     }
   ],
   "meta": {
@@ -1364,42 +1368,42 @@
     "fullExchangeName": "NYSE",
     "instrumentType": "EQUITY",
     "firstTradeDate": 322151400,
-    "regularMarketTime": 1798664402,
+    "regularMarketTime": 1798750802,
     "hasPrePostMarketData": true,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 724.79,
-    "regularMarketChangePercent": -0.666,
-    "fulldayPrice": 722.67,
-    "fulldayChange": -6.98,
-    "fulldayChangePercent": -0.957,
-    "fiftyTwoWeekHigh": 731.84,
+    "regularMarketPrice": 720.36,
+    "regularMarketChangePercent": -0.611,
+    "fulldayPrice": 720.36,
+    "fulldayChange": -6.65,
+    "fulldayChangePercent": -0.918,
+    "fiftyTwoWeekHigh": 732.11,
     "fiftyTwoWeekLow": 435.27,
-    "regularMarketDayHigh": 731.84,
-    "regularMarketDayLow": 721.39,
-    "regularMarketVolume": 1286719,
+    "regularMarketDayHigh": 724.77,
+    "regularMarketDayLow": 715.51,
+    "regularMarketVolume": 1047325,
     "longName": "Thermo Fisher Scientific Inc.",
     "shortName": "Thermo Fisher Scientific Inc",
-    "chartPreviousClose": 583.45,
+    "chartPreviousClose": 579.45,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1798621200,
-        "end": 1798641000,
+        "start": 1798707600,
+        "end": 1798727400,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1798641000,
-        "end": 1798664400,
+        "start": 1798727400,
+        "end": 1798750800,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1798664400,
-        "end": 1798678800,
+        "start": 1798750800,
+        "end": 1798765200,
         "gmtoffset": -18000
       }
     },
@@ -1415,7 +1419,6 @@
       "2y",
       "5y",
       "10y",
-      "ytd",
       "max"
     ]
   }

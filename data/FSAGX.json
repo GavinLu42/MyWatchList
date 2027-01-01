@@ -1,7 +1,7 @@
 {
   "symbol": "FSAGX",
   "name": "Fidelity Select Gold Portfolio",
-  "updated": "2026-12-31T02:23:15.497675+00:00",
+  "updated": "2027-01-01T02:35:00.672614+00:00",
   "news": [
     {
       "title": "S&P 500 dips, Nasdaq higher after data shows moderate inflation rise - Reuters",
@@ -326,6 +326,13 @@
       "category": "company"
     },
     {
+      "title": "Fidelity Select Financials Portfolio Q4 2024 Review - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcjE3Sl9EMVYtTmViZHhkR0JvYWM3dmdMOEFhZDBNUkhyaTRJMmJ1SFJWcjl1aEt0QjZ3WmVxMVNZbmpTajhTdktDeUtMUVhGNlAwT1RBWWs1cVprRGdQTW85NTRIb1IzbkVVQnN3X0Q2QnhnMWNrTlFSZVM0NjB6a0JnMzhvVmRwMTNtdnJYc25tSUVXWHhz?oc=5",
+      "pubDate": "Wed, 12 Mar 2025 07:00:00 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
       "title": "Fidelity Select Communication Services Portfolio Q2 2024 Review - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYTctZnFZNVJabk5SdV9rM1k3RzE2OEdpbnFVQXlmWEF6TUtCOHhnbGxwV3pZUk9BTnlwTmlyWDA2OGh0RUtJM3dGOWF3a0hVN0xtbEV4T2haUzVvRWdSWS1iMFAtM0RnOWp1OXJSdkp5SDRzbmcyd2RmMjVmZWNacTUtUm9VWGppVnNxU2RDNk5nS3ZyLU80bHJKRXFtWGRHazJHUXR0Yw?oc=5",
       "pubDate": "Wed, 11 Sep 2024 07:00:00 GMT",
@@ -345,20 +352,9 @@
       "pubDate": "Wed, 11 Dec 2024 08:00:00 GMT",
       "source": "",
       "category": "company"
-    },
-    {
-      "title": "Fund Files: Fidelity PM departs, Virtus PM to retire - Citywire",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRGZSZEZWUDhFYXc0YVRKQzdMd3lNQ0tqWkZ3eW5jV3NrYmt6eFNSMnI5M0d1MWRUX3pjUGN2U2IzTUFKbXFPakhMZnBSMDU4ZHE2VFRoQ0ExWmxTOFRMNk9uYmxwbzhIRkdsWUVxZVF0MFdSZWdiaFA5ZEVScGFBRnRvQXVCSGhDTS1UZXVUMDdQZnZwYW5NcS13WQ?oc=5",
-      "pubDate": "Wed, 11 Dec 2024 08:00:00 GMT",
-      "source": "",
-      "category": "company"
     }
   ],
   "prices": [
-    {
-      "date": "2025-12-31",
-      "close": 58.46
-    },
     {
       "date": "2026-01-02",
       "close": 58.28
@@ -1354,6 +1350,14 @@
     {
       "date": "2026-12-29",
       "close": 53.31
+    },
+    {
+      "date": "2026-12-30",
+      "close": 52.33
+    },
+    {
+      "date": "2026-12-31",
+      "close": 53.27
     }
   ],
   "meta": {
@@ -1364,39 +1368,39 @@
     "fullExchangeName": "Nasdaq",
     "instrumentType": "MUTUALFUND",
     "firstTradeDate": 503591400,
-    "regularMarketTime": 1798678947,
+    "regularMarketTime": 1798765354,
     "hasPrePostMarketData": false,
     "gmtoffset": -18000,
     "timezone": "EST",
     "exchangeTimezoneName": "America/New_York",
-    "regularMarketPrice": 52.33,
-    "regularMarketChangePercent": -1.838,
-    "fulldayPrice": 52.33,
-    "fulldayChange": -0.98,
-    "fulldayChangePercent": -1.838,
+    "regularMarketPrice": 53.27,
+    "regularMarketChangePercent": 1.796,
+    "fulldayPrice": 53.27,
+    "fulldayChange": 0.94,
+    "fulldayChangePercent": 1.796,
     "fiftyTwoWeekHigh": 79.83,
     "fiftyTwoWeekLow": 47.4,
     "longName": "Fidelity Select Gold",
     "shortName": "Fidelity Select Gold Pt",
-    "chartPreviousClose": 59.13,
+    "chartPreviousClose": 58.46,
     "priceHint": 2,
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1798621200,
-        "end": 1798641000,
+        "start": 1798707600,
+        "end": 1798727400,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1798641000,
-        "end": 1798664400,
+        "start": 1798727400,
+        "end": 1798750800,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1798664400,
-        "end": 1798678800,
+        "start": 1798750800,
+        "end": 1798765200,
         "gmtoffset": -18000
       }
     },
