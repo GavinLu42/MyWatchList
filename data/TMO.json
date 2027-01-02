@@ -1,7 +1,7 @@
 {
   "symbol": "TMO",
   "name": "Thermo Fisher Scientific",
-  "updated": "2027-01-01T02:35:11.591190+00:00",
+  "updated": "2027-01-02T02:33:45.527987+00:00",
   "news": [
     {
       "title": "Thermo Fisher Scientific stock raises guidance and trades at EUR 596.90 - AD HOC NEWS",
@@ -1419,6 +1419,7 @@
       "2y",
       "5y",
       "10y",
+      "ytd",
       "max"
     ]
   }

@@ -1,7 +1,7 @@
 {
   "symbol": "FXAIX",
   "name": "Fidelity 500 Index Fund",
-  "updated": "2027-01-01T02:34:58.507002+00:00",
+  "updated": "2027-01-02T02:33:33.320167+00:00",
   "news": [
     {
       "title": "Stock Market News From Sept. 30, 2026: Dow, S&P 500 Fall; Nasdaq Rises After PCE Inflation Data; Boeing, GameStop, Robinhood, Micron and More Movers - barrons.com",
@@ -165,6 +165,13 @@
       "category": "company"
     },
     {
+      "title": "Fidelity 500 Index Fund (FXAIX) Forecast - TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94MDloSXpKTHAtVFh4Ym9IRF9GUEY0ajdDSVk2RVByVTZjVlVtb3kwTU81bG5LczIzQ0xxMzlvcVg5T0llVTN3QmFVOEtOSmJsT0ZSUXY5ZFI3RnpNTDRONDVn?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 08:00:00 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
       "title": "S&P 500 vs. Dow Jones: Which Performs Better? - SmartAsset.com",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqczJoVlFEeUQ0X1hKMVloN1hyUndxQVZIZXdSSDZBbGRFNmwzckZUcS13OGxxLXk0b1BRcHRqbWF6am9WZXBtNzlMNFBpUFRlYkRkNnNaRk9ENTU0S0FJa213?oc=5",
       "pubDate": "Wed, 29 Jul 2026 07:00:00 GMT",
@@ -256,6 +263,13 @@
       "category": "company"
     },
     {
+      "title": "Jack Bogle Told Investors to Own the Market 'Warts and All.' Then Nvidia Soared 31% and Moved a 68-Year-Old's $1 Million S&P 500 Index Fund by $16,000 in a Day - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPeWpqdGdacTZPMTljdGNoS29YWngxWjZ4NTdreWtOOE0xdXVfcTJaS3hFVk80NDR1cDNLbk1YSjA3R2x0THl2YW1fUkNFNTRmSlNWSnU4bmV6c0xyS2tfbmZnNlZWVGVmV0pWck5NUUFOSEhxNlBrU1hzMzJWRmV2RW91YWdwMHdCQm41eVZ5NjBnRnBJNHBjYkZNUFhBQTVNdnZYZkFfUE5fQ2pEc2drN0RnWXV0ZlIyOUZ2cXR3VWV4NlNGTlB1UVJ2bWIxcEJuWllKZEZINVVxT1ExSFI3NHVkbk15c0NuZmR5QkZtOXg0a0RLeEx6VnlHYlhnRWR4WjJrZ0p4Y0VWUjhqdnNqLUx6RmZ1SVhFU1pCWE1WOA?oc=5",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
       "title": "The Best Index Funds for 2026 - Morningstar",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CT3VYLUNKQzhYb05rbGtqNTBESnNhSFFuWV8tdTZaQXpXMzZPbjUxSXI1VUVVejFsbmV4RDA2ZkhyT2VnVGQwMnNBNTQ2ZDJuakdiSUpGRmVoOFhlcWMw?oc=5",
       "pubDate": "Wed, 24 May 2023 08:23:53 GMT",
@@ -336,20 +350,6 @@
       "title": "Fidelity 500 Index (FXAIX) stock price, news, quote and history - Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HWEg5eHFHN2ZkbnVTcGhmV21xZnNrUVV4YjJwb0pXQmU4elVVVTVUcmJjRUFCMkFFN3NNN3RyanM1RWVBR05fS2pTYnpwbEIyQm1n?oc=5",
       "pubDate": "Wed, 21 Oct 2026 14:58:10 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
-      "title": "Fidelity 500 Index Institutional Prem (FXAIX) stock price, news, quote and history - Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pMmRodVZGZm1JUFFUZFA0WUtsOFpQNlNIenJNLUpidDR2X2IyOW43SzJOV0dvTnhiWFBWeEJpNFBUMVc5Q3AxR1ZESG56a0hzOEVv?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 14:55:06 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
-      "title": "Fidelity 500 Index (FXAIX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BRHVnMlZfYmhTY0w4enVJLUlwSjk1MHUtTGplanV4SHFzTmJ6SldmWGxGWWZ6MEtBOTBaYU9EOG9oazZkN0VWcUdCZF92dzdFY1BB?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 14:29:28 GMT",
       "source": "",
       "category": "company"
     }
@@ -1387,20 +1387,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1798707600,
         "end": 1798727400,
+        "start": 1798707600,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1798727400,
         "end": 1798750800,
+        "start": 1798727400,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1798750800,
         "end": 1798765200,
+        "start": 1798750800,
         "gmtoffset": -18000
       }
     },

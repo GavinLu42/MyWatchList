@@ -1,7 +1,7 @@
 {
   "symbol": "SMH",
   "name": "VanEck Semiconductor ETF",
-  "updated": "2027-01-01T02:35:02.674045+00:00",
+  "updated": "2027-01-02T02:33:37.439791+00:00",
   "news": [
     {
       "title": "Micron's AI Earnings Surge Boosts Korean Semiconductor Hopes - chosun.com",
@@ -172,6 +172,13 @@
       "category": "company"
     },
     {
+      "title": "Form 4 VanEck Semiconductor ETF For: 30 December By Investing.com - Investing.com India",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUE9TUXdsRnVCSS04QTA4SU1EOGpOa2tkaWpWSV9fQ3k5NjBSRzdFQ1FfSWZpdnFqSnhHY0VBQWVXcG9PLVhHNXRoZmpaM1dtLU9yeXhEUE92ZkhKd09wRE5WUEpENWE2ZV9nTW4zNEN5ZUVYcFAydkxLUGctMENTbDJ4cTlBSTNNREMzWmNpMHlRQTdlb3R3NWlsZm1OU010TmdlWUxIWlpPT2pK?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 20:54:44 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
       "title": "Form 4 VanEck Semiconductor ETF For: 30 December By Investing.com - Investing.com Canada",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSzljMmJqWlFGYXk3emR2TzRuR1dac0FjMk9iRjZwWWZZS2dTQkloYmdXT0g3M2xPME16a2xXX1gtZkxpQk5fV1dNSDRibGlEdzFsMEtnQWp5WGRaZDFUdEZMbTdRWFZPNkwydjdvaXVzZHZlUW0yV2R6OHJIREZOVlJ3UUJyN0lNRFp1S2R4NHYxbXhkeEhxeWFaWld3UGJlMmlYTm50N3BLLXNl?oc=5",
       "pubDate": "Wed, 30 Dec 2026 20:43:42 GMT",
@@ -186,9 +193,23 @@
       "category": "company"
     },
     {
+      "title": "The 5 Best Semiconductor ETFs for 2027 - Webull",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wLVhlenBIS1ZtZzdCNFphcDFhZWtFUGdjaVVVRzItZk1ZbXhPVUZobzZJOWZTcV9wX1N0enZwVklOT1QzRVdRa3U3MFdHTG1CcWVwZnhEWDA?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 14:42:45 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
       "title": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500 - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVENIYjVRcFJMZjM3b0ViSURKdjllOUpvdlJ4UnVkS0x1YXU3M1NlSERpeF81MF9rSUNFNkZRc0RaT1BEMl9obVZNZG5lTzRpT0dsUVY4MmxRTk8xczBPQUxjT2pDU2MwejctRG4wTWVRU3A3cXQ5STN0VnptUTBVVk9MeUxyMWNiWDh4R0NPVkhfWjdIdTZFM3VCUlpKMDVZZ2FoR3VPVQ?oc=5",
       "pubDate": "Wed, 30 Dec 2026 03:31:30 GMT",
+      "source": "",
+      "category": "company"
+    },
+    {
+      "title": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500 - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNNy1HTVBvWlV2eHhqS0hxZEdwOE15allrX2RSd2dPODFlUU5xS2tCT2I1S19DS1dzTWc0OHotaTBGU3FsVU5TWlBJWVk3X0laSjJ0Q3JlQ0N1Y1llRjdWN2VJMlRXU1l5Q3M3NWRVaUt6TkJnWFhSdW4yT0V2QUt1bE1SZzktUkVlR3lORjAzbXRwM0VhZ3hkN0VJY0JUdGx2Nkt4eWFnVHVaVERkMDBpRjJ2dDF4VmFyT2Q4SDEySEplNXcwdlhjcUpXd2RKeE84SVhEc3pkSmxIU3hSTTByQjc1bVE2S01Gd3ZDVWRWQ0FsOEJmeXZjZ194M25HbHZfd1lnYzNKNTFBVTVUcGR5UHZhT01TMDl5bzE3TzdFWkRuMmJnRkE?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 03:26:27 GMT",
       "source": "",
       "category": "company"
     },
@@ -329,27 +350,6 @@
       "title": "Semiconductor ETF's Pre-Earnings Tightrope: Nvidia's Report Arrives Amid Record Outflows and Diverge - Ad-hoc-news.de",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSjV3Y2NoODBEMG5TT3F1S2FkV3JvNmlfeE1malZsVU9xXy1VcERJRExjZXlnZDZaeXJzYnU1YUl2MVR6M09vWVFYdEQ3YzdDek1ucGhjSjdZWk93QUx1Q2NmalRLSkFGdm9SX2lIb1FEUWRrYWRxWTgzM3VtUW5zM1IxTjU0YlI4UE9FNDlCdHFiNXNQbHNMUEtEMzA1a3VNX185WFZ3QXJSSTN3NGthMmc5dTYyaS1femRTWVBTU24zclEwcGtpQkk0aHN1M2ZWdEtKeUVxc0lsMjg?oc=5",
       "pubDate": "Wed, 26 Aug 2026 14:04:05 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
-      "title": "Prediction: SOXX Will Continue to Outperform SMH. Here's Why. - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYVkya01CZGRQbUp2bXdUazdGcDNTaUtRSUNLdUtyTWRWaWdHN3gxbzdNSEhnTEJXRVA5Qkdka3RWQXBFdGxEejdwcl9OMWE3ajBYT24xbGxGSEVtaTZ1bmx1NldTQm5IeXp4OTZBRGx0WS13bEdCZXBuWFVnMTRSWUdGaVoyVXlSZWZSaThDOEg3blltblpZNGpBVUd5TzR2VjJzdGJJb2QybFJRTnZFUVE0OFUwbE5PMU5oZUdEOE9paFhwRnZwTlFEcmlseG1SU3NN?oc=5",
-      "pubDate": "Wed, 26 Aug 2026 12:21:15 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
-      "title": "Chip ETF's Balancing Act: Record Outflows Meet Nvidia's Moment of Truth - Ad-hoc-news.de",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa3RFV3BHMnJDb2dpZ25SM1hYWXdSdkk4blNral82MXYwUHRHeVNfTjhEZ0R0NnFlTUhpMkVqMWowMS1pZUVwMGc1cXQxMVhwSExmR1U0RXIzSzJFdHI4VHhQWExrLWpZRGRfeXNuU29WdS1wS1F1OXZaSzRxX1lpMkVXbk05b0JIV0dwaHM1MjRlNHNMem4xQ3laQ0NkTGM2T0NjeUs1Sm82WkEzdUlzNmtvZGVWbUFEaWV2QmVud1YtTDlYWWNRRGY5Mm1yU0RyR211U1BNa0hDQQ?oc=5",
-      "pubDate": "Wed, 26 Aug 2026 12:12:18 GMT",
-      "source": "",
-      "category": "company"
-    },
-    {
-      "title": "Prediction: SOXX Will Continue to Outperform SMH. Here's Why. - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUmh2NU9UNzFkamxEdXpjTWxsQ0Jnb2tvOTI1WHVjVkdDLVRPZ3pvbnFrelVYalI1NEZsNEV3Z2VXTXk0UDRHSkx0eXFlQkxwV1BhOWhFQl9GQWlmYVFvLURDOTVURmNWTnRXUnZuMDZ2d1RwWlBfNWN5eXlIVUJTdnNNY2NwQTVyNUNDR2N1cFFWOXhuWkJwdzVNQUV5d2NaMFN6WlZNeDJ4Qm9mUmg5cy0wWFhvVmtuNVRiZ2JwMGtVV3RUVTZ1UXlxdnlSc29GbmRBWnV4QklRUQ?oc=5",
-      "pubDate": "Wed, 26 Aug 2026 11:54:00 GMT",
       "source": "",
       "category": "company"
     }
@@ -1419,6 +1419,7 @@
       "2y",
       "5y",
       "10y",
+      "ytd",
       "max"
     ]
   }
